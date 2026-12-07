@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;display=swap">
 <style>
-  :root { --bg:#2a0912; --bg2:#3a0f1b; --ink:#fdebee; --ink2:#dcaab4; --acc:#ff5c7a; --acc2:#ffc6a3; --on:#2a0912; --btn:#ff6a86; --on-btn:#2a0912; --line:#56202f; --det:#ffc6a3; --metal:linear-gradient(170deg, #ff5c7a 10%, #ff8f8f 45%, #ffc6a3 80%); --lk:#ff5c7a; --acc-t:#ff5c7a; --acc2-t:#ffc6a3; --estrela:#ff5c7a; --on-acc2:#141414; --sub:#2a0912; --moldura:color-mix(in srgb, #ff5c7a 55%, transparent); --wm:#ff5c7a; --r-b:2px; --r-f:2px; --f-d:"Shrikhand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-s:"Shrikhand", "Segoe Script", "Snell Roundhand", "Brush Script MT", "TeX Gyre Chorus", Georgia, serif; --f-b:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-h:"Shrikhand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-d:400; --w-s:400; --w-h:400; --f-tag:italic 700 1em "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  :root { --bg:#2a0912; --bg2:#3a0f1b; --ink:#fdebee; --ink2:#dcaab4; --acc:#ff5c7a; --acc2:#ffc6a3; --on:#2a0912; --btn:#ff6a86; --on-btn:#2a0912; --line:#56202f; --det:#ffc6a3; --metal:linear-gradient(170deg, #ff5c7a 10%, #ff8f8f 45%, #ffc6a3 80%); --lk:#ff5c7a; --acc-t:#ff5c7a; --acc2-t:#ffc6a3; --estrela:#ff5c7a; --on-acc2:#141414; --sub:#2a0912; --moldura:color-mix(in srgb, #ff5c7a 55%, transparent); --wm:#ff5c7a; --r-b:14px; --r-f:22px; --dk:#3a0f1b; --dk-ink:#ffffff; --dk-ink2:color-mix(in srgb, #ffffff 78%, #3a0f1b); --dk-ac:#ffc6a3; --bl:#ff5c7a; --bl-ink:#141414; --bl-ac:#3a0f1b; --bl-btn:#141414; --bl-on:#ffffff; --ac8:#ff5c7a; --card8:#3a0f1b; --on-ac8:#141414; --hx-bg:#2a0912; --hx-ink:#fdebee; --hx-ink2:#dcaab4; --hx-btn:#ff6a86; --hx-on:#2a0912; --hx-ac:#ffc6a3; --f-d:"Shrikhand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-s:"Shrikhand", "Segoe Script", "Snell Roundhand", "Brush Script MT", "TeX Gyre Chorus", Georgia, serif; --f-b:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-h:"Shrikhand", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-d:400; --w-s:400; --w-h:400; --f-tag:italic 700 1em "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
@@ -185,45 +185,128 @@
   html.calmo *, html.calmo *::before, html.calmo *::after { animation:none !important; transition:none !important; } html.calmo { scroll-behavior:auto; }
   html.calmo [data-r] { opacity:1 !important; transform:none !important; }
 
-  .a-noite .hero { background:var(--bg); }
-  .a-noite .h-foto { position:absolute; left:0; right:0; top:0; height:60svh; z-index:-2; }
-  .a-noite .h-foto img { animation:kb 16s cubic-bezier(.2,.6,.2,1) both; }
-  .a-noite .h-foto::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 75%, transparent) 0%, transparent 26%, transparent 42%, color-mix(in srgb, var(--bg) 70%, transparent) 70%, var(--bg) 99%); }
-  @keyframes kb { from { transform:scale(1.1); } to { transform:none; } }
-  .a-noite .anel { position:absolute; z-index:-1; width:min(86vw, 380px); aspect-ratio:1; border-radius:50%; border:2px solid var(--det); right:-22vw; top:8svh; pointer-events:none; }
-  .a-noite .h-txt { padding:calc(60svh - 230px) 0 52px; }
-  .a-noite .nota-g { color:var(--ink); margin-bottom:12px; }
-  .a-noite .wm { --fs:min(30vw, calc((100vw - 40px) / var(--em))); line-height:.86; letter-spacing:-.02em; }
-  .a-noite .wm .l { background:var(--metal); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; padding:.04em .04em .06em 0; }
-  .a-noite .wm .s { font:var(--w-s) .4em/1 var(--f-s); color:var(--det); margin:-.12em 0 0 1.3em; }
-  .a-noite .tag { color:var(--acc2); font:600 15px/1.4 var(--f-b); letter-spacing:.06em; margin:20px 0 12px; }
-  .a-noite .chamada { margin-bottom:26px; }
-  .a-noite .s-menu .cartao { background:var(--bg2); }
-  .a-noite .s-menu h2 { background:var(--metal); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
-  .a-noite .nota { background:var(--bg); border-block:1px solid var(--line); }
-  .a-noite .nota .num { font-family:var(--f-d); background:var(--metal); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
+  /* ---- v8 beleza: peças comuns ---- */
+  .hc-grid, .hb-palco, .hr-grid, .hs-grid { grid-template-columns:minmax(0, 1fr); } .hc-grid > *, .hb-palco > *, .hr-grid > *, .hs-grid > * { min-width:0; }
+  .kick8 { font:600 13px/1.4 var(--f-b); letter-spacing:.16em; text-transform:uppercase; color:var(--ac8); margin-bottom:14px; }
+  .w8 { --fs:min(calc(var(--cap8) * var(--k8, 1)), calc(var(--col8) / var(--em))); font-family:var(--f-d); font-weight:var(--w-d); font-size:var(--fs); line-height:.92; letter-spacing:-.01em; max-width:100%; }
+  .w8 .l { display:block; white-space:nowrap; }
+  .w8.cx8 .l { text-transform:uppercase; letter-spacing:.01em; }
+  .w8 .s { display:block; white-space:nowrap; font:italic 400 .5em/1 var(--f-d); color:var(--ac8); margin:.08em 0 0 .9em; text-transform:none; letter-spacing:0; }
+  .w8.scr .s { font-family:var(--f-s); font-weight:var(--w-s); font-style:normal; font-size:.62em; margin:-.22em 0 0 1.1em; }
+  .t8 { font:var(--w-h) clamp(34px, 5.2vw, 58px)/1.04 var(--f-h); }
+  .t8 .d { font-style:italic; color:var(--ac8); }
+  .scr-t .t8 .d { font-family:var(--f-s); font-weight:var(--w-s); font-style:normal; font-size:1.18em; line-height:.8; }
+  .t8.cen { text-align:center; }
+  .i8 { display:inline-grid; place-items:center; width:46px; height:46px; flex:none; color:var(--ac8); }
+  .i8 svg { width:30px; height:30px; }
+  .dst { list-style:none; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px 18px; }
+  .dst li { display:flex; align-items:center; gap:10px; min-width:0; }
+  .dst .i8 { width:42px; height:42px; border:1px solid color-mix(in srgb, currentColor 30%, transparent); border-radius:50%; }
+  .dst .i8 svg { width:21px; height:21px; }
+  .dst b { display:block; font:700 14px/1.25 var(--f-b); }
+  .dst small { display:block; font:500 12.5px/1.3 var(--f-b); opacity:.78; }
+  .dst.mini { display:flex; flex-wrap:wrap; gap:12px 26px; margin-top:26px; }
+  .dst.mini .i8 { border:0; width:30px; height:30px; } .dst.mini .i8 svg { width:24px; height:24px; }
+  .destaques8 { padding:34px 0 !important; border-block:1px solid var(--line); }
+  .ag { display:inline-flex; align-items:center; gap:8px; font:700 14px/1 var(--f-b); letter-spacing:.02em; text-decoration:none; color:var(--lk); padding:12px 0 4px; }
+  .ag svg { width:18px; height:18px; transition:transform .2s ease; } .ag:hover svg { transform:translateX(4px); }
+  .ag-b { background:var(--btn); color:var(--on-btn); padding:14px 20px; border-radius:var(--r-b); margin-top:14px; }
+  figure.sem { display:grid; place-items:center; background:linear-gradient(150deg, var(--bg2), color-mix(in srgb, var(--ac8) 28%, var(--bg2))); }
+  figure.sem .ic8 { width:34%; max-width:120px; aspect-ratio:1; color:var(--ac8); } figure.sem .ic8 svg { width:100%; height:100%; }
+  .selo8 { display:block; }
+  .selo8 .f { fill:var(--sl-bg, var(--bg)); } .selo8 .r { fill:none; stroke:var(--sl-ink, var(--ac8)); stroke-width:1; }
+  .selo8 .t { fill:var(--sl-ink, var(--ac8)); font:700 13.5px var(--f-b); letter-spacing:2px; }
+  .selo8 .m { fill:var(--sl-ink, var(--ac8)); font-family:var(--f-d); font-weight:var(--w-d); } .selo8 .m.n { font-family:var(--f-d); }
+  .selo8 .giro { transform-origin:100px 100px; animation:giro 40s linear infinite; }
+  @keyframes giro { to { rotate:360deg; } }
+  @keyframes surge { from { transform:scale(1.1); } to { transform:none; } }
+  .hero figure img { animation:surge 1.4s cubic-bezier(.2,.7,.2,1) both; }
+  /* faixa com foto */
+  .faixa8 .fx-in { display:grid; background:var(--dk); color:var(--dk-ink); overflow:hidden; border-radius:var(--r-f); }
+  .faixa8 .fx-foto { aspect-ratio:4/3; }
+  .faixa8 .fx-tx { padding:34px 24px 40px; }
+  .faixa8 .kick8 { color:var(--dk-ac); }
+  .faixa8 .t8 .d { color:var(--dk-ac); }
+  .faixa8 p:not(.kick8) { color:var(--dk-ink2); margin:0 0 26px; max-width:30em; }
+  .faixa8 .btn { background:var(--dk-ink); color:var(--dk); }
+  /* intro */
+  .intro8 { text-align:center; } .intro8 .frase { font:var(--w-h) clamp(26px, 3.6vw, 40px)/1.25 var(--f-h); max-width:24em; margin:0 auto; text-wrap:balance; }
+  /* passos */
+  .passos8 ol { list-style:none; display:grid; gap:26px; margin-top:34px; counter-reset:p; }
+  .passos8 li { position:relative; display:grid; gap:6px; justify-items:start; }
+  .passos8 li b { width:52px; height:52px; border-radius:50%; display:grid; place-items:center; background:var(--btn); color:var(--on-btn); font:var(--w-h) 22px/1 var(--f-h); margin-bottom:8px; }
+  .passos8 li p { color:var(--ink2); }
+  /* galeria em círculos */
+  .galeria8 { padding-top:20px !important; }
+  .galeria8 .circ { display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; }
+  .galeria8 figure { aspect-ratio:1; border-radius:50%; box-shadow:0 0 0 6px var(--bg), 0 0 0 7px var(--line); }
+  /* final */
+  .final8 .fn-in { display:grid; background:var(--dk); color:var(--dk-ink); border-radius:var(--r-f); overflow:hidden; }
+  .final8 .fn-tx { padding:44px 26px 48px; text-align:center; display:grid; justify-items:center; }
+  .final8 .kick8 { color:var(--dk-ac); } .final8 .t8 { margin-bottom:26px; } .final8 .t8 .d { color:var(--dk-ac); }
+  .final8 .btn { background:var(--dk-ink); color:var(--dk); }
+  .final8 .fn-foto { aspect-ratio:16/10; }
+  /* cartões com foto e nome embaixo */
+  .sv-fotos8 .cab { display:grid; gap:18px; justify-items:start; margin-bottom:34px; }
+  .cd-f { list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:30px 20px; }
+  .cd-f li { display:flex; flex-direction:column; gap:6px; align-items:flex-start; }
+  .cd-f figure { width:100%; aspect-ratio:4/5; border-radius:var(--r-f); margin-bottom:10px; }
+  .cd-f h3 { font-size:clamp(23px, 2.4vw, 28px); } .cd-f p { color:var(--ink2); font-size:15.5px; line-height:1.45; }
   @media (min-width:860px) {
-    .a-noite .hero { min-height:min(calc(100svh - var(--topo)), 900px); display:flex; flex-direction:column; }
-    .a-noite .h-in { flex:1; display:flex; flex-direction:column; }
-    .a-noite .h-foto { left:auto; width:52%; height:auto; bottom:0; }
-    .a-noite .h-foto::after { background:linear-gradient(90deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 55%, transparent) 22%, transparent 55%), linear-gradient(0deg, color-mix(in srgb, var(--bg) 80%, transparent), transparent 30%); }
-    .a-noite .anel { width:min(78svh, 520px); right:calc(26% - min(39svh, 260px)); top:50%; translate:0 -48%; }
-    .a-noite .h-txt { flex:1; display:flex; flex-direction:column; justify-content:center; padding:0 0 5svh; max-width:56%; }
-    .a-noite .wm { --fs:min(24svh, 200px, calc(var(--W) * .52 / var(--em))); }
+    .dst { grid-template-columns:repeat(4, minmax(0, 1fr)); }
+    .passos8 ol { grid-template-columns:repeat(3, 1fr); gap:40px; }
+    .passos8 li:not(:last-child)::after { content:""; position:absolute; top:26px; left:68px; right:-28px; height:1px; background:var(--line); }
+    .faixa8 .fx-in { grid-template-columns:1.1fr 1fr; align-items:center; } .faixa8 .fx-foto { aspect-ratio:auto; height:100%; min-height:420px; } .faixa8 .fx-tx { padding:60px 64px; }
+    .final8.com-foto .fn-in { grid-template-columns:1fr 1fr; align-items:stretch; } .final8.com-foto .fn-foto { aspect-ratio:auto; min-height:380px; order:2; }
+    .final8.com-foto .fn-tx { text-align:left; justify-items:start; align-content:center; padding:56px 64px; }
+    .galeria8 .circ { grid-template-columns:repeat(4, 1fr); gap:30px; }
+    .sv-fotos8 .cab { grid-template-columns:1fr auto; align-items:end; }
+    .cd-f.n3 { grid-template-columns:repeat(3, 1fr); } .cd-f.n4 { grid-template-columns:repeat(4, 1fr); } .cd-f.n5, .cd-f.n6 { grid-template-columns:repeat(3, 1fr); }
+  }
+
+  .a-salao .hs-grid { display:grid; gap:30px; padding:4px 0 44px; }
+  .gig8 { --fs:min(var(--cap8), calc(var(--col8) / var(--em))); font:var(--w-d) var(--fs)/.92 var(--f-d); text-transform:uppercase; letter-spacing:.005em; }
+  .gig8 .l { display:block; white-space:nowrap; } .gig8 .c0 { color:var(--ink); } .gig8 .c1 { color:var(--ac8); }
+  .a-salao .hs-txt { --col8:calc(100vw - 40px); --cap8:26vw; }
+  .a-salao .chamada { margin:20px 0 22px; color:var(--ink); }
+
+  .a-salao .hs-arte { position:relative; justify-self:center; width:min(80vw, 360px); }
+  .a-salao .hs-foto { aspect-ratio:4/5; border-radius:var(--r-f); box-shadow:0 0 0 2px var(--ac8), 0 30px 60px -30px rgba(0,0,0,.6); }
+  .a-salao .hs-selo { position:absolute; right:-16px; top:-22px; width:118px; height:118px; --sl-bg:var(--ac8); --sl-ink:var(--on-ac8); rotate:8deg; }
+  .sv-salao .t8 { margin-bottom:34px; }
+  .cd-n { list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap:18px; }
+  .cd-n li { position:relative; background:var(--card8); border-radius:var(--r-f); padding:10px 10px 20px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:6px; }
+  .cd-n .num { position:absolute; left:20px; top:20px; z-index:2; width:44px; height:44px; border-radius:50%; display:grid; place-items:center; background:var(--ac8); color:var(--on-ac8); font:700 15px/1 var(--f-b); }
+  .cd-n figure { width:100%; aspect-ratio:4/3.6; border-radius:calc(var(--r-f) - 4px); margin-bottom:10px; }
+  .cd-n h3 { font:var(--w-d) clamp(24px, 2.6vw, 30px)/1.05 var(--f-d); text-transform:uppercase; padding:0 8px; }
+  .cd-n p { color:var(--ink2); font-size:15.5px; padding:0 10px; }
+  .cd-n .ag { margin-top:auto; background:var(--btn); color:var(--on-btn); padding:12px 20px; border-radius:999px; }
+  .a-salao .destaques8 { background:var(--bg2); border:0; }
+  .a-salao .visita .cx { background:var(--bg2); border-radius:var(--r-f); padding:30px 22px; }
+  @media (min-width:860px) {
+    .a-salao .hs-grid { grid-template-columns:minmax(0, 1.5fr) minmax(0, 1fr); gap:56px; align-items:center; min-height:max(430px, min(calc(100svh - var(--topo) - 72px), 820px)); padding:0 0 26px; }
+    .a-salao .hs-txt { --col8:min(57vw, 680px); --cap8:min(19svh, 180px); }
+    .a-salao .hs-arte { width:auto; height:calc(max(430px, min(calc(100svh - var(--topo) - 72px), 820px)) - 56px); max-height:640px; aspect-ratio:4/5.2; justify-self:end; margin-right:14px; }
+    .a-salao .hs-foto { height:100%; aspect-ratio:auto; }
+    .a-salao .hs-selo { right:-20px; top:-14px; width:min(24svh, 150px); height:min(24svh, 150px); }
+    .cd-n.n3 { grid-template-columns:repeat(3, 1fr); } .cd-n.n4 { grid-template-columns:repeat(4, 1fr); }
+    .a-salao .visita .cx { padding:48px; }
   }
 
 </style>
 </head>
-<body class="a-noite">
+<body class="a-salao metal scr-t">
 <div class="aviso">Demonstração criada pelo Studio SuperDeck. Ainda não é o site oficial de Carola Esmalteria &amp; Bar.</div>
-<header class="hero" id="topo"><figure class="h-foto"><img src="https://images.unsplash.com/photo-1777287216954-2b4b22bb6bf2?auto=format&fit=crop&w=1400&q=70" alt="" fetchpriority="high"></figure><div class="cx h-in"><nav class="nav" aria-label="Principal"><a class="marca" href="#topo" aria-label="Carola Esmalteria &amp; Bar, início"><span class="mono">C</span></a><div class="lk"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#visita">Como chegar</a></div><button class="mov" type="button" aria-label="Alternar movimento"><i></i><span>Movimento</span></button></nav><div class="h-txt"><p class="nota-g"><span class="e" aria-hidden="true">★</span><span><b>4,6</b> no Google, 48 avaliações</span></p><h1 class="wm" style="--em:4.44; --em-j:4.44; --cap:min(22svh, 190px)" aria-label="Carola Esmalteria &amp; Bar"><span class="l">Carola</span><span class="s">Esmalteria &amp; Bar</span></h1><p class="tag">Manicure, pedicure e drinque na R. Néo Alves Martins</p><p class="chamada">Fazer as unhas com um drinque na mão. Esmalteria e bar no Centro de Maringá.</p><div class="acoes"><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a><span class="status" id="status" role="status"><i></i><span>Veja os horários</span></span></div></div></div></header>
+<header class="hero" id="topo"><div class="cx"><nav class="nav" aria-label="Principal"><a class="marca" href="#topo" aria-label="Carola Esmalteria &amp; Bar, início"><span class="mono">C</span></a><div class="lk"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#visita">Como chegar</a></div><button class="mov" type="button" aria-label="Alternar movimento"><i></i><span>Movimento</span></button></nav><div class="hs-grid"><div class="hs-txt"><p class="nota-g"><span class="e" aria-hidden="true">★</span><span><b>4,6</b> no Google, 48 avaliações</span></p><p class="kick8">Manicure, pedicure e drinque na R. Néo Alves Martins</p><h1 class="gig8" data-fit style="--em:7.18" aria-label="Carola Esmalteria &amp; Bar"><span class="l c0">Carola</span><span class="l c1">Esmalteria &amp; Bar</span></h1><p class="chamada">Fazer as unhas com um drinque na mão. Esmalteria e bar no Centro de Maringá.</p><div class="acoes"><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a><span class="status" id="status" role="status"><i></i><span>Veja os horários</span></span></div></div><div class="hs-arte"><figure class="hs-foto"><img src="https://images.unsplash.com/photo-1777287216954-2b4b22bb6bf2?auto=format&fit=crop&w=1400&q=70" alt="" style="object-position:50% 40%" fetchpriority="high"></figure><svg class="selo8 hs-selo" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="a-selo8 hs-selo" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="98" class="f"/><circle cx="100" cy="100" r="56" class="r"/><g class="giro"><text class="t"><textPath href="#a-selo8 hs-selo" textLength="472" lengthAdjust="spacing">NOTA 4,6 NO GOOGLE • 48 AVALIAÇÕES • </textPath></text></g><text x="100" y="102" text-anchor="middle" dominant-baseline="central" class="m n" style="font-size:34px">4,6</text></svg></div></div></div></header>
 <main>
-<section class="servicos s-menu" id="servicos"><div class="cx"><div class="cartao"><h2 data-r>O que a gente faz</h2><p class="intro" data-r>Manicure, pedicure e drinque na R. Néo Alves Martins</p><ul class="itens"><li data-r style="--i:0"><div class="lin"><h3>Manicure e pedicure</h3><span class="pts" aria-hidden="true"></span><a class="val" href="tel:+554433465556">Consultar por telefone</a></div><p>Unhas bem feitas, sem pressa.</p></li><li data-r style="--i:1"><div class="lin"><h3>Esmaltação</h3><span class="pts" aria-hidden="true"></span><a class="val" href="tel:+554433465556">Consultar por telefone</a></div><p>Cores para todos os gostos.</p></li><li data-r style="--i:2"><div class="lin"><h3>Bar</h3><span class="pts" aria-hidden="true"></span><a class="val" href="tel:+554433465556">Consultar por telefone</a></div><p>Para transformar o cuidado em um bom momento.</p></li></ul><p class="obs" data-r>Valores e horários livres: é só ligar.</p><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a></div></div></section>
-<section class="galeria g-mosaico"><div class="cx"><div class="gal"><figure data-r style="--i:0"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:1"><img src="https://images.unsplash.com/photo-1762373349045-c2decd4ec3f3?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:2"><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:3"><img src="https://images.unsplash.com/photo-1630843599725-32ead7671867?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure></div><p class="legenda">Fotos ilustrativas. No site final entram as fotos reais de Carola Esmalteria &amp; Bar.</p></div></section>
+<section class="servicos sv-salao" id="servicos"><div class="cx"><h2 class="t8 cen" data-r><span class="n">Nossos</span> <span class="d">serviços</span></h2><ul class="cd-n n3"><li data-r style="--i:0"><span class="num">01</span><figure class=""><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Manicure e pedicure</h3><p>Unhas bem feitas, sem pressa.</p><a class="ag" href="tel:+554433465556" aria-label="Ligar e agendar: Manicure e pedicure">Ligar e agendar<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li data-r style="--i:1"><span class="num">02</span><figure class=""><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Esmaltação</h3><p>Cores para todos os gostos.</p><a class="ag" href="tel:+554433465556" aria-label="Ligar e agendar: Esmaltação">Ligar e agendar<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li data-r style="--i:2"><span class="num">03</span><figure class=" sem" aria-hidden="true"><span class="ic8"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.2 6.2a4.9 4.9 0 0 1-9.6 0z"/><path d="M12 14.2V20.5M8 21h8"/></svg></span></figure><h3>Bar</h3><p>Para transformar o cuidado em um bom momento.</p><a class="ag" href="tel:+554433465556" aria-label="Ligar e agendar: Bar">Ligar e agendar<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul><p class="legenda">Fotos ilustrativas. No site final entram as fotos reais de Carola Esmalteria &amp; Bar.</p><p class="obs" data-r>Valores e horários livres: é só ligar.</p></div></section>
+<section class="destaques8" aria-label="Destaques"><div class="cx"><ul class="dst"><li><span class="i8"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.2 6.1L12 17l-5.5 2.9 1.2-6.1-4.5-4.2 6.1-.8z"/></svg></span><span><b>4,6 no Google</b><small>48 avaliações</small></span></li><li><span class="i8"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span><b>Centro</b><small>Maringá, PR</small></span></li><li><span class="i8"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M12 7v5l3.2 2"/></svg></span><span><b>Dias: ter. a sáb.</b><small>8h às 20h, ter. a sex.</small></span></li><li><span class="i8"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><b>Agendamento por telefone</b><small>(44) 3346-5556</small></span></li></ul></div></section>
+<section class="faixa8"><div class="cx"><div class="fx-in"><figure class="fx-foto"><img src="https://images.unsplash.com/photo-1762373349045-c2decd4ec3f3?auto=format&fit=crop&w=1100&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><div class="fx-tx"><p class="kick8">Carola Esmalteria &amp; Bar</p><h2 class="t8 " data-r><span class="n">Um tempo</span> <span class="d">só seu</span></h2><p>Fazer as unhas com um drinque na mão. Esmalteria e bar no Centro de Maringá.</p><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a></div></div></div></section>
 <section class="nota" id="avaliacoes"><div class="cx"><p class="num" data-r>4,6</p><p class="est" aria-hidden="true">★★★★★</p><p class="txt">É a nota de Carola Esmalteria &amp; Bar no Google, com 48 avaliações de clientes.</p><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Carola%20Esmalteria%20%26%20Bar%20Maring%C3%A1%20PR" target="_blank" rel="noopener">Ler as avaliações no Google</a><small>Nota consultada no Google Maps em dezembro de 2026.</small></div></section>
+<section class="passos8"><div class="cx"><h2 class="t8 " data-r><span class="n">Como</span> <span class="d">agendar</span></h2><ol><li data-r style="--i:0"><b>1</b><h3>Ligue para a gente</h3><p>Toque em Ligar agora e fale direto.</p></li><li data-r style="--i:1"><b>2</b><h3>Escolha dia e horário</h3><p>A confirmação vem na própria conversa.</p></li><li data-r style="--i:2"><b>3</b><h3>Venha até aqui</h3><p>R. Néo Alves Martins, 2275, Sala 02, Centro.</p></li></ol></div></section>
 <section class="visita" id="visita"><div class="cx"><div><h2 data-r>Venha conhecer</h2><table><tr data-dia="1"><td>Segunda</td><td>Fechado</td></tr><tr data-dia="2"><td>Terça</td><td>8h às 20h</td></tr><tr data-dia="3"><td>Quarta</td><td>8h às 20h</td></tr><tr data-dia="4"><td>Quinta</td><td>8h às 20h</td></tr><tr data-dia="5"><td>Sexta</td><td>8h às 20h</td></tr><tr data-dia="6"><td>Sábado</td><td>8h às 16h</td></tr><tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr></table><p class="end"><b>R. Néo Alves Martins, 2275, Sala 02</b><br>Centro, Maringá, PR</p><div class="acoes"><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Carola%20Esmalteria%20%26%20Bar%20Maring%C3%A1%20PR" target="_blank" rel="noopener">Traçar rota</a></div></div><iframe class="mapa" title="Mapa com a localização de Carola Esmalteria &amp; Bar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Carola%20Esmalteria%20%26%20Bar%2C%20R.%20N%C3%A9o%20Alves%20Martins%2C%202275%2C%20Sala%2002%2C%20Maring%C3%A1%20PR&amp;output=embed"></iframe></div></section>
 <section class="faq"><div class="cx"><h2 data-r>Dúvidas rápidas</h2><details><summary>Como eu agendo?</summary><p>Por telefone: toque em Ligar agora e fale direto com a equipe.</p></details><details><summary>Onde fica?</summary><p>R. Néo Alves Martins, 2275, Sala 02, Centro, Maringá. O botão Traçar rota abre o caminho no Google Maps.</p></details><details><summary>Qual o horário de funcionamento?</summary><p>A tabela completa está em Venha conhecer, e o site mostra se está aberto agora.</p></details><details><summary>Quanto custa?</summary><p>Valores e horários livres: é só ligar.</p></details></div></section>
-<section class="final"><div class="cx"><p class="fm" aria-hidden="true">Carola</p><h2 data-r>Reserve um horário só seu.</h2><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a></div></section>
+<section class="final8 com-foto"><div class="cx"><div class="fn-in"><figure class="fn-foto"><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=900&q=70" alt="" style="object-position:50% 50%" loading="lazy"></figure><div class="fn-tx"><p class="kick8">Carola Esmalteria &amp; Bar</p><h2 class="t8 " data-r><span class="n">Reserve um horário</span> <span class="d">só seu</span></h2><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a></div></div></div></section>
 </main>
 <footer><div class="cx">Carola Esmalteria &amp; Bar, R. Néo Alves Martins, 2275, Sala 02, Centro, Maringá, PR<br>Site de demonstração feito pelo Studio SuperDeck. Fotos ilustrativas de banco de imagens (Unsplash).</div></footer>
 <div class="barra"><a class="btn" href="tel:+554433465556" target="_blank" rel="noopener">Ligar agora</a></div>
@@ -267,6 +350,19 @@
     tabs.forEach(function (t, i) { t.addEventListener("click", function () { abrir(t); });
       t.addEventListener("keydown", function (ev) { var k = ev.key === "ArrowRight" ? 1 : ev.key === "ArrowLeft" ? -1 : 0; if (k) { ev.preventDefault(); abrir(tabs[(i + k + tabs.length) % tabs.length], true); } }); });
     if (tabs.length) abrir(tabs[0]);
+  })();
+
+  (function () {
+    var d = document;
+    function fit() {
+      d.querySelectorAll("[data-fit]").forEach(function (h) {
+        var alvo = h.closest("[data-fs]") || h; alvo.style.removeProperty("--fs");
+        var r = h.clientWidth / h.scrollWidth;
+        if (r < 1) alvo.style.setProperty("--fs", (parseFloat(getComputedStyle(h).fontSize) * r * .97) + "px");
+      });
+    }
+    fit(); if (d.fonts && d.fonts.ready) d.fonts.ready.then(fit);
+    var t; window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 120); });
   })();
 
 </script>
