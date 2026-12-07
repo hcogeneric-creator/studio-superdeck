@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<title>Climaster Ar Condicionado | Parque das Grevíleas, Maringá (demonstração)</title>
+<meta name="description" content="Instalação, limpeza, manutenção e carga de gás de ar-condicionado, com atendimento em Maringá.">
+<meta property="og:title" content="Climaster Ar Condicionado">
+<meta property="og:description" content="Instalação, limpeza, manutenção e carga de gás de ar-condicionado, com atendimento em Maringá.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap">
+<style>
+:root { --bg:#FFFFFF; --bg2:#F3F4F6; --papel:#FFFFFF; --ink:#0B2545; --ink2:#54667D; --linha:#CED3DA; --acc:#3BB4EA; --on:#0B2545; --acc2:#FFFFFF; --acc-t:#297EA4; --acc2-t:#949494; --acc2-i:#FFFFFF; --ink2-i:#C9CFD6; --cano1:#5E6F84; --cano2:#919DAB; --cano3:#C0C6CF; --sombra:rgba(0,0,0,0.22); --estrela:#F5B301; --foco:#0B2545; --pedra:#FFFFFF; --risco:rgba(11,37,69,0.85); --marca:rgba(255,255,255,0.38); --f-d:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --f-t:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --w-d:800; --w-d2:500; --w-h:800; --st:125%; --caixa:none; --esp:-0.025em; --esp2:0; --esp-h:-.02em; --fs1:min(calc((100vw - 40px) / 5.93), 96px);--fs2:min(calc((100vw - 40px) / 9.85), calc(var(--fs1) * 0.5)); }
+
+*, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--ink); font:400 17px/1.6 var(--f-t); -webkit-font-smoothing:antialiased; overflow-x:hidden; padding-bottom:92px; }
+a { color:inherit; }
+svg { display:block; }
+h1, h2, h3 { font-weight:inherit; }
+ul, ol { list-style:none; }
+:focus-visible { outline:3px solid var(--foco); outline-offset:3px; }
+.nw { white-space:nowrap; }
+.sr { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+.pular { position:absolute; left:12px; top:-80px; z-index:60; background:var(--ink); color:var(--bg); padding:12px 18px; font-weight:700; text-decoration:none; }
+.pular:focus { top:12px; }
+.tela { display:flex; flex-direction:column; }
+.aviso { background:var(--ink); color:var(--bg); font:500 13px/1.4 var(--f-t); text-align:center; padding:7px 16px; position:relative; z-index:5; }
+.cx { width:min(1240px, 100% - 40px); margin-inline:auto; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:58px; padding:14px 28px; background:var(--acc); color:var(--on);
+  font:700 17px/1.2 var(--f-t); text-decoration:none; text-align:left; border-radius:var(--raio); transition:transform .18s ease, box-shadow .18s ease; }
+.btn svg { width:23px; height:23px; flex:none; }
+.btn:hover { transform:translateY(-2px); box-shadow:0 12px 26px -12px var(--sombra); }
+.btn2 { display:inline-flex; align-items:center; gap:9px; min-height:46px; padding:10px 18px; border-radius:var(--raio); color:inherit; text-decoration:none;
+  font:700 15px/1.2 var(--f-t); box-shadow:inset 0 0 0 2px currentColor; transition:background-color .18s ease, color .18s ease; }
+.btn2 svg { width:19px; height:19px; flex:none; }
+.btn2:hover { background:var(--ink); color:var(--bg); box-shadow:inset 0 0 0 2px var(--ink); }
+.topo { display:flex; justify-content:space-between; align-items:center; gap:10px 18px; flex-wrap:wrap; padding:18px 0; position:relative; z-index:3; }
+.topo a { display:inline-flex; align-items:center; gap:8px; text-decoration:none; font:600 15px/1.25 var(--f-t); min-height:44px; }
+.topo a:hover span { text-decoration:underline; text-underline-offset:4px; }
+.topo svg { width:20px; height:20px; flex:none; }
+.nota { display:inline-flex; align-items:center; gap:10px; font:500 15.5px/1.3 var(--f-t); }
+.nota b { font-weight:800; }
+.estrelas { position:relative; display:inline-block; font-size:18px; line-height:1; letter-spacing:2px; color:var(--linha); white-space:nowrap; }
+.estrelas::before { content:"★★★★★"; }
+.estrelas::after { content:"★★★★★"; position:absolute; left:0; top:0; width:var(--v); overflow:hidden; color:var(--estrela); }
+.status { display:inline-flex; align-items:center; gap:10px; font:600 15.5px/1.3 var(--f-t); }
+.status i { width:10px; height:10px; border-radius:50%; background:currentColor; opacity:.45; flex:none; }
+.status.aberto i { background:#22B35E; opacity:1; box-shadow:0 0 0 4px rgba(34,179,94,.25); }
+.status.fechado i { background:#E5484D; opacity:1; box-shadow:0 0 0 4px rgba(229,72,77,.24); }
+.fatos { display:flex; flex-wrap:wrap; align-items:center; gap:12px 28px; }
+.wm { display:block; }
+.wm .l1, .wm .l2 { display:block; font-family:var(--f-d); font-stretch:var(--st); text-transform:var(--caixa); }
+.wm .l1 { font-size:var(--fs1); font-weight:var(--w-d); letter-spacing:var(--esp); }
+.wm .l2 { font-size:var(--fs2); font-weight:var(--w-d2); }
+main > section { padding:clamp(64px, 9vw, 120px) 0; position:relative; }
+table.horas { width:100%; border-collapse:collapse; margin-top:16px; font-variant-numeric:tabular-nums; }
+table.horas th, table.horas td { padding:11px 2px; border-bottom:1px solid var(--linha); text-align:left; font-weight:400; color:var(--ink2); }
+table.horas td { text-align:right; }
+table.horas tr.hoje th, table.horas tr.hoje td { color:var(--ink); font-weight:800; }
+table.horas tr.hoje th::after { content:" (hoje)"; font-weight:500; }
+.onde .status { margin-top:4px; }
+.end { font:var(--w-h) clamp(26px, 3vw, 38px)/1.15 var(--f-d); font-stretch:var(--st); margin:14px 0 22px; }
+.end small { display:block; font:400 18px/1.4 var(--f-t); font-stretch:100%; color:var(--ink2); margin-top:8px; }
+.rodape { padding:34px 0 40px; border-top:1px solid var(--linha); color:var(--ink2); font-size:14px; line-height:1.7; }
+.rodape p + p { margin-top:6px; }
+.rodape b { color:var(--ink); }
+.flutua { position:fixed; right:14px; bottom:calc(14px + env(safe-area-inset-bottom, 0px)); z-index:40; display:inline-flex; align-items:center; gap:9px;
+  min-height:58px; padding:0 22px 0 18px; border-radius:999px; background:var(--acc); color:var(--on); font:700 16px/1 var(--f-t); text-decoration:none;
+  box-shadow:0 14px 30px -10px rgba(0,0,0,.5), 0 0 0 2px var(--bg); transition:transform .25s ease, opacity .25s ease, visibility 0s linear 0s; }
+.flutua svg { width:24px; height:24px; }
+.flutua.oculto { transform:translateY(150%); opacity:0; visibility:hidden; transition:transform .25s ease, opacity .25s ease, visibility 0s linear .25s; }
+@media (min-width:900px) {
+  body { padding-bottom:0; }
+  .flutua { display:none; }
+  .tela { min-height:100vh; min-height:100svh; }
+  .hero { flex:1; }
+}
+@media (max-width:420px) {
+  .btn { width:100%; padding:14px 18px; font-size:16.5px; }
+  .topo a { font-size:14px; }
+  .topo .cid { display:none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+
+.l-clima { --raio:999px; }
+.l-clima .hero { position:relative; display:flex; flex-direction:column; isolation:isolate; }
+.l-clima .painel-ar { order:3; position:relative; background:var(--acc); overflow:hidden; height:min(96vw, 400px); margin-top:4px; border-top-left-radius:72px; }
+.l-clima .painel-ar svg { position:absolute; left:50%; top:22px; width:min(500px, 94%); height:auto; transform:translateX(-50%); }
+.l-clima .rajada { stroke-dasharray:70 930; animation:sopro var(--t) linear infinite; animation-delay:var(--a); }
+@keyframes sopro { from { stroke-dashoffset:1000; } to { stroke-dashoffset:0; } }
+.l-clima .corpo { display:flex; align-items:center; padding:6px 0 44px; position:relative; z-index:2; }
+.l-clima .wm { margin-bottom:22px; }
+.l-clima .wm .l1 { line-height:.9; }
+.l-clima .wm .l2 { line-height:1.05; margin-top:.3em; letter-spacing:-.01em; }
+.l-clima .chamada { font-size:clamp(17px, 1.45vw, 21px); line-height:1.5; max-width:30em; color:var(--ink2); margin-bottom:28px; }
+.l-clima .acoes { margin-bottom:24px; }
+.l-clima h2 { font:var(--w-d) clamp(32px, 4.2vw, 56px)/1.02 var(--f-d); font-stretch:var(--st); letter-spacing:-.025em; text-wrap:balance; }
+.l-clima .servicos { background:var(--papel); }
+.l-clima .cab { display:grid; gap:16px; margin-bottom:44px; }
+.l-clima .cab p { color:var(--ink2); max-width:34em; font-size:18px; }
+.l-clima .grade { display:grid; border-top:2px solid var(--ink); }
+.l-clima .grade li { display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:30px 0 34px; border-bottom:1px solid var(--linha); }
+.l-clima .grade .ic { width:56px; height:56px; color:var(--acc-t); margin-bottom:6px; }
+.l-clima .grade h3 { font:var(--w-d) 24px/1.15 var(--f-d); font-stretch:var(--st); letter-spacing:-.015em; }
+.l-clima .grade p { color:var(--ink2); flex:1; }
+.l-clima .grade .btn2 { margin-top:6px; }
+.l-clima .passos { background:var(--ink); color:var(--bg); --foco:var(--bg); overflow:hidden; }
+.l-clima .passos ol { display:grid; gap:34px; margin-top:44px; position:relative; }
+.l-clima .passos li { position:relative; }
+.l-clima .passos .n { display:block; font:var(--w-d) 84px/1 var(--f-d); font-stretch:var(--st); color:var(--acc2-i); margin-bottom:14px; }
+.l-clima .passos h3 { font:700 23px/1.2 var(--f-t); }
+.l-clima .passos p { color:var(--ink2-i); margin-top:8px; max-width:23em; }
+.l-clima .onde .cx { display:grid; gap:56px; }
+.l-clima .onde h2 { font:700 20px/1.3 var(--f-t); font-stretch:100%; letter-spacing:0; }
+.l-clima .final { background:var(--acc); color:var(--on); --foco:var(--on); }
+.l-clima .final .cx { display:grid; gap:30px; align-items:center; }
+.l-clima .final h2 { max-width:18em; }
+.l-clima .final .btn { background:var(--on); color:var(--acc); }
+@media (min-width:640px) {
+  .l-clima .grade { grid-template-columns:1fr 1fr; }
+  .l-clima .grade li { padding-right:28px; }
+  .l-clima .grade li:nth-child(even) { padding-left:28px; border-left:1px solid var(--linha); }
+}
+@media (min-width:900px) {
+  .l-clima .painel-ar { order:0; position:absolute; top:0; right:0; bottom:0; width:37%; height:auto; margin:0; border-radius:0 0 0 clamp(70px, 9vw, 170px); z-index:0; }
+  .l-clima .painel-ar svg { top:max(40px, 7vh); width:min(540px, 84%); }
+  .l-clima .topo .fone { color:var(--on); --foco:var(--on); }
+  .l-clima .corpo { flex:1; padding:0 0 max(40px, 6vh); }
+  .l-clima .txt { width:60%; padding-right:24px; }
+  .l-clima .cab { grid-template-columns:1fr 1fr; align-items:end; gap:40px; }
+  .l-clima .passos ol { grid-template-columns:repeat(3, 1fr); gap:48px; }
+  .l-clima .passos ol::before { content:""; position:absolute; left:84px; right:calc(33.333% - 32px); top:42px; border-top:3px dashed var(--acc2-i); opacity:.45; }
+  .l-clima .passos .n { position:relative; display:inline-block; background:var(--ink); padding-right:18px; }
+  .l-clima .onde .cx { grid-template-columns:1fr 1fr; gap:80px; }
+  .l-clima .final .cx { grid-template-columns:1fr auto; gap:48px; }
+}
+@media (min-width:1080px) {
+  .l-clima .grade { grid-template-columns:repeat(4, 1fr); }
+  .l-clima .grade li { padding:32px 26px 36px; border-left:1px solid var(--linha); border-bottom:0; }
+  .l-clima .grade li:first-child { border-left:0; padding-left:0; }
+  .l-clima .grade li:nth-child(even) { padding-left:26px; }
+}
+
+@media (min-width:900px) { :root { --fs1:min(calc((min(100vw - 40px, 1240px) * .6 - 24px) / 5.93), 17.5vh, 176px);--fs2:min(calc((min(100vw - 40px, 1240px) * .6 - 24px) / 9.85), calc(var(--fs1) * 0.36)); } }
+
+</style>
+</head>
+<body class="l-clima">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="tela">
+<div class="aviso">Demonstração criada pelo Studio SuperDeck. Ainda não é o site oficial de Climaster Ar Condicionado.</div>
+<header class="hero" id="topo">
+  <div class="painel-ar"><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ac-corpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F2F6F9"/><stop offset="1" stop-color="#D9E2E9"/></linearGradient>
+    <filter id="ac-sombra" x="-20%" y="-30%" width="140%" height="190%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <g fill="none" stroke="#0B2545" stroke-opacity=".24" stroke-width="2.4" stroke-linecap="round"><path d="M124.0 232.0C120.2 248.0 109.1 296.0 101.3 328.0C93.5 360.0 87.2 392.0 77.2 424.0C67.1 456.0 52.5 488.0 40.9 520.0C29.4 552.0 17.2 584.0 8.0 616.0C-1.3 648.0 -7.9 680.0 -14.4 712.0C-21.0 744.0 -24.8 776.0 -31.4 808.0C-38.1 840.0 -45.1 872.0 -54.6 904.0C-64.1 936.0 -82.6 984.0 -88.2 1000.0" pathLength="1000"/><path d="M177.0 232.0C174.9 248.0 171.1 296.0 164.7 328.0C158.3 360.0 148.4 392.0 138.6 424.0C128.8 456.0 114.1 488.0 105.9 520.0C97.7 552.0 92.7 584.0 89.4 616.0C86.1 648.0 88.1 680.0 86.0 712.0C84.0 744.0 83.1 776.0 77.2 808.0C71.3 840.0 61.0 872.0 50.6 904.0C40.3 936.0 21.1 984.0 15.2 1000.0" pathLength="1000"/><path d="M230.0 232.0C228.6 248.0 228.0 296.0 221.5 328.0C215.1 360.0 198.7 392.0 191.2 424.0C183.7 456.0 177.7 488.0 176.6 520.0C175.4 552.0 181.9 584.0 184.5 616.0C187.0 648.0 193.2 680.0 191.9 712.0C190.6 744.0 184.7 776.0 176.6 808.0C168.4 840.0 152.8 872.0 143.0 904.0C133.1 936.0 121.6 984.0 117.3 1000.0" pathLength="1000"/><path d="M283.0 232.0C282.0 248.0 279.6 296.0 276.8 328.0C274.0 360.0 267.7 392.0 266.4 424.0C265.1 456.0 267.7 488.0 269.0 520.0C270.4 552.0 274.1 584.0 274.6 616.0C275.1 648.0 274.5 680.0 272.0 712.0C269.5 744.0 263.8 776.0 259.8 808.0C255.8 840.0 250.3 872.0 247.9 904.0C245.6 936.0 246.2 984.0 245.8 1000.0" pathLength="1000"/><path d="M336.0 232.0C335.4 248.0 332.5 296.0 332.4 328.0C332.3 360.0 331.5 392.0 335.4 424.0C339.2 456.0 350.4 488.0 355.5 520.0C360.7 552.0 365.5 584.0 366.1 616.0C366.8 648.0 362.3 680.0 359.2 712.0C356.1 744.0 349.1 776.0 347.4 808.0C345.8 840.0 346.0 872.0 349.3 904.0C352.6 936.0 364.1 984.0 367.1 1000.0" pathLength="1000"/><path d="M389.0 232.0C389.6 248.0 387.6 296.0 392.4 328.0C397.1 360.0 408.9 392.0 417.5 424.0C426.1 456.0 439.4 488.0 444.2 520.0C449.0 552.0 447.9 584.0 446.3 616.0C444.8 648.0 436.5 680.0 435.0 712.0C433.4 744.0 432.3 776.0 437.1 808.0C441.9 840.0 453.8 872.0 463.8 904.0C473.8 936.0 491.5 984.0 497.0 1000.0" pathLength="1000"/><path d="M442.0 232.0C445.2 248.0 453.3 296.0 461.0 328.0C468.7 360.0 480.8 392.0 488.3 424.0C495.9 456.0 501.7 488.0 506.3 520.0C510.9 552.0 512.3 584.0 516.1 616.0C519.8 648.0 522.7 680.0 528.7 712.0C534.7 744.0 543.2 776.0 551.9 808.0C560.6 840.0 572.2 872.0 580.8 904.0C589.5 936.0 600.0 984.0 603.9 1000.0" pathLength="1000"/><path d="M495.0 232.0C500.4 248.0 516.0 296.0 527.2 328.0C538.5 360.0 554.3 392.0 562.4 424.0C570.5 456.0 571.3 488.0 575.7 520.0C580.1 552.0 581.6 584.0 588.6 616.0C595.5 648.0 605.6 680.0 617.4 712.0C629.3 744.0 646.5 776.0 659.8 808.0C673.2 840.0 687.7 872.0 697.3 904.0C706.8 936.0 713.8 984.0 717.1 1000.0" pathLength="1000"/></g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"><path class="rajada" style="--t:4.2s;--a:-0.00s" d="M124.0 232.0C120.2 248.0 109.1 296.0 101.3 328.0C93.5 360.0 87.2 392.0 77.2 424.0C67.1 456.0 52.5 488.0 40.9 520.0C29.4 552.0 17.2 584.0 8.0 616.0C-1.3 648.0 -7.9 680.0 -14.4 712.0C-21.0 744.0 -24.8 776.0 -31.4 808.0C-38.1 840.0 -45.1 872.0 -54.6 904.0C-64.1 936.0 -82.6 984.0 -88.2 1000.0" pathLength="1000"/><path class="rajada" style="--t:4.8s;--a:-1.37s" d="M177.0 232.0C174.9 248.0 171.1 296.0 164.7 328.0C158.3 360.0 148.4 392.0 138.6 424.0C128.8 456.0 114.1 488.0 105.9 520.0C97.7 552.0 92.7 584.0 89.4 616.0C86.1 648.0 88.1 680.0 86.0 712.0C84.0 744.0 83.1 776.0 77.2 808.0C71.3 840.0 61.0 872.0 50.6 904.0C40.3 936.0 21.1 984.0 15.2 1000.0" pathLength="1000"/><path class="rajada" style="--t:5.4s;--a:-2.74s" d="M230.0 232.0C228.6 248.0 228.0 296.0 221.5 328.0C215.1 360.0 198.7 392.0 191.2 424.0C183.7 456.0 177.7 488.0 176.6 520.0C175.4 552.0 181.9 584.0 184.5 616.0C187.0 648.0 193.2 680.0 191.9 712.0C190.6 744.0 184.7 776.0 176.6 808.0C168.4 840.0 152.8 872.0 143.0 904.0C133.1 936.0 121.6 984.0 117.3 1000.0" pathLength="1000"/><path class="rajada" style="--t:6.0s;--a:-4.11s" d="M283.0 232.0C282.0 248.0 279.6 296.0 276.8 328.0C274.0 360.0 267.7 392.0 266.4 424.0C265.1 456.0 267.7 488.0 269.0 520.0C270.4 552.0 274.1 584.0 274.6 616.0C275.1 648.0 274.5 680.0 272.0 712.0C269.5 744.0 263.8 776.0 259.8 808.0C255.8 840.0 250.3 872.0 247.9 904.0C245.6 936.0 246.2 984.0 245.8 1000.0" pathLength="1000"/><path class="rajada" style="--t:4.2s;--a:-0.48s" d="M336.0 232.0C335.4 248.0 332.5 296.0 332.4 328.0C332.3 360.0 331.5 392.0 335.4 424.0C339.2 456.0 350.4 488.0 355.5 520.0C360.7 552.0 365.5 584.0 366.1 616.0C366.8 648.0 362.3 680.0 359.2 712.0C356.1 744.0 349.1 776.0 347.4 808.0C345.8 840.0 346.0 872.0 349.3 904.0C352.6 936.0 364.1 984.0 367.1 1000.0" pathLength="1000"/><path class="rajada" style="--t:4.8s;--a:-1.85s" d="M389.0 232.0C389.6 248.0 387.6 296.0 392.4 328.0C397.1 360.0 408.9 392.0 417.5 424.0C426.1 456.0 439.4 488.0 444.2 520.0C449.0 552.0 447.9 584.0 446.3 616.0C444.8 648.0 436.5 680.0 435.0 712.0C433.4 744.0 432.3 776.0 437.1 808.0C441.9 840.0 453.8 872.0 463.8 904.0C473.8 936.0 491.5 984.0 497.0 1000.0" pathLength="1000"/><path class="rajada" style="--t:5.4s;--a:-3.22s" d="M442.0 232.0C445.2 248.0 453.3 296.0 461.0 328.0C468.7 360.0 480.8 392.0 488.3 424.0C495.9 456.0 501.7 488.0 506.3 520.0C510.9 552.0 512.3 584.0 516.1 616.0C519.8 648.0 522.7 680.0 528.7 712.0C534.7 744.0 543.2 776.0 551.9 808.0C560.6 840.0 572.2 872.0 580.8 904.0C589.5 936.0 600.0 984.0 603.9 1000.0" pathLength="1000"/><path class="rajada" style="--t:6.0s;--a:-4.59s" d="M495.0 232.0C500.4 248.0 516.0 296.0 527.2 328.0C538.5 360.0 554.3 392.0 562.4 424.0C570.5 456.0 571.3 488.0 575.7 520.0C580.1 552.0 581.6 584.0 588.6 616.0C595.5 648.0 605.6 680.0 617.4 712.0C629.3 744.0 646.5 776.0 659.8 808.0C673.2 840.0 687.7 872.0 697.3 904.0C706.8 936.0 713.8 984.0 717.1 1000.0" pathLength="1000"/></g>
+  <rect x="70" y="104" width="480" height="150" rx="36" fill="#000" opacity=".28" filter="url(#ac-sombra)"/>
+  <rect x="50" y="64" width="520" height="172" rx="34" fill="url(#ac-corpo)"/>
+  <path d="M86 170H534" stroke="#C8D3DC" stroke-width="2"/>
+  <rect x="98" y="192" width="424" height="18" rx="9" fill="#0B2545"/>
+  <path d="M104 218Q310 240 516 218" fill="none" stroke="#BFCBD5" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="522" cy="110" r="6.5" fill="#3BB4EA"/>
+</svg></div>
+  <div class="cx topo"><a class="ondefica" href="https://www.google.com/maps/search/?api=1&amp;query=Climaster%20Ar%20Condicionado%2C%20R.%20Peru%C3%ADbe%2C%20563%2C%20Parque%20das%20Grev%C3%ADleas%2C%20Maring%C3%A1%20-%20PR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7Z"/><circle cx="12" cy="9.8" r="2.6"/></svg><span>Parque das Grevíleas<span class="cid">, Maringá</span></span></a><a class="fone" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp (44) 99168-3058"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>(44) 99168-3058</span></a></div>
+  <div class="cx corpo">
+    <div class="txt">
+      <h1 class="wm"><span class="l1">Climaster</span> <span class="l2">Ar Condicionado</span></h1>
+      <p class="chamada">Instalação, limpeza, manutenção e carga de gás de <span class="nw">ar-condicionado</span>, com atendimento em Maringá.</p>
+      <div class="acoes"><a class="btn" id="cta" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento no WhatsApp</span></a></div>
+      <div class="fatos"><p class="nota"><span class="estrelas" style="--v:100%" aria-hidden="true"></span><span><span class="sr">Nota </span><b>5,0</b> no Google · 178 avaliações</span></p><p class="status" data-status><i aria-hidden="true"></i><span>Seg a sex, 8h às 18h</span></p></div>
+    </div>
+  </div>
+</header>
+</div>
+<main id="conteudo">
+<section class="servicos" id="servicos" aria-labelledby="t-serv">
+  <div class="cx">
+    <div class="cab"><h2 id="t-serv">O que a Climaster faz</h2>
+    <p>Escolha o serviço e toque em Pedir orçamento: o WhatsApp abre com a mensagem pronta, já com o nome do serviço.</p></div>
+    <ul class="grade"><li><svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="9" rx="3"/><path d="M7 9.5h18"/><path d="M16 16v10M11.5 21.5 16 26l4.5-4.5"/></svg><h3>Instalação</h3><p>Instalação de <span class="nw">ar-condicionado</span> em casa, apartamento ou comércio.</p><a class="btn2" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Instala%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Pedir orçamento de instalação no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></li><li><svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="26" height="9" rx="3"/><path d="M7 9.5h18"/><path d="M9 17c0 2-1.6 3-1.6 4.6a1.6 1.6 0 0 0 3.2 0C10.6 20 9 19 9 17ZM16 19c0 2-1.6 3-1.6 4.6a1.6 1.6 0 0 0 3.2 0C17.6 22 16 21 16 19ZM23 17c0 2-1.6 3-1.6 4.6a1.6 1.6 0 0 0 3.2 0C24.6 20 23 19 23 17Z"/></svg><h3>Limpeza e higienização</h3><p>Limpeza de filtros, serpentina e bandeja para o ar sair limpo e o aparelho render mais.</p><a class="btn2" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Limpeza%20e%20higieniza%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Pedir orçamento de limpeza e higienização no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></li><li><svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 4.5a6 6 0 0 0-6.8 8.2L4.6 21.8a2.4 2.4 0 0 0 3.4 3.4l9.1-9.1a6 6 0 0 0 8.2-6.8l-3.7 3.7-3.4-.8-.8-3.4 3.1-4.3Z"/></svg><h3>Manutenção</h3><p>Revisão do aparelho que pinga, faz barulho ou parou de gelar como antes.</p><a class="btn2" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Manuten%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Pedir orçamento de manutenção no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></li><li><svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="16" cy="18" r="10"/><path d="M16 18l5-5M11 23.5h10M16 8V4M12.5 4h7"/><path d="M8.6 15.5l1.6.6M23.4 15.5l-1.6.6M16 10.5v1.6"/></svg><h3>Carga de gás</h3><p>Verificação de vazamento e recarga do gás quando o aparelho perde força para gelar.</p><a class="btn2" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Carga%20de%20g%C3%A1s." target="_blank" rel="noopener" aria-label="Pedir orçamento de carga de gás no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></li></ul>
+  </div>
+</section>
+<section class="passos" aria-labelledby="t-passos">
+  <div class="cx">
+    <h2 id="t-passos">Como funciona</h2>
+    <ol><li><span class="n" aria-hidden="true">1</span><h3><span class="sr">Passo 1: </span>Chame no WhatsApp</h3><p>Toque no botão e conte o que precisa: instalar, limpar ou consertar o aparelho.</p></li><li><span class="n" aria-hidden="true">2</span><h3><span class="sr">Passo 2: </span>Receba o orçamento</h3><p>A Climaster responde com o orçamento, e você tira as dúvidas ali mesmo, na conversa.</p></li><li><span class="n" aria-hidden="true">3</span><h3><span class="sr">Passo 3: </span>Agende</h3><p>Escolha o melhor dia e horário para o serviço.</p></li></ol>
+  </div>
+</section>
+<section class="onde" aria-labelledby="t-onde">
+  <div class="cx">
+    <div><h2 id="t-onde">Endereço</h2><p class="end">R. Peruíbe, 563<small>Parque das Grevíleas, Maringá - PR</small></p><a class="btn2" href="https://www.google.com/maps/search/?api=1&amp;query=Climaster%20Ar%20Condicionado%2C%20R.%20Peru%C3%ADbe%2C%20563%2C%20Parque%20das%20Grev%C3%ADleas%2C%20Maring%C3%A1%20-%20PR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7Z"/><circle cx="12" cy="9.8" r="2.6"/></svg><span>Abrir no Google Maps</span></a></div>
+    <div><h2>Horário</h2><p class="status" data-status><i aria-hidden="true"></i><span>Seg a sex, 8h às 18h</span></p><table class="horas"><caption class="sr">Horário de atendimento</caption><tbody><tr data-dia="1"><th scope="row">Segunda</th><td>8h às 18h</td></tr><tr data-dia="2"><th scope="row">Terça</th><td>8h às 18h</td></tr><tr data-dia="3"><th scope="row">Quarta</th><td>8h às 18h</td></tr><tr data-dia="4"><th scope="row">Quinta</th><td>8h às 18h</td></tr><tr data-dia="5"><th scope="row">Sexta</th><td>8h às 18h</td></tr><tr data-dia="6"><th scope="row">Sábado</th><td>Fechado</td></tr><tr data-dia="0"><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="final" aria-labelledby="t-final">
+  <div class="cx">
+    <h2 id="t-final">Ar pingando, fazendo barulho ou sem gelar? Chame a Climaster.</h2>
+    <a class="btn" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento no WhatsApp</span></a>
+  </div>
+</section>
+</main>
+<footer class="rodape"><div class="cx"><p><b>Climaster Ar Condicionado</b> · R. Peruíbe, 563, Parque das Grevíleas, Maringá - PR · WhatsApp (44) 99168-3058</p><p>Site de demonstração feito pelo Studio SuperDeck com as informações públicas do Google Maps (endereço, horário e avaliações). As ilustrações foram desenhadas para esta página.</p></div></footer>
+<a class="flutua" href="https://wa.me/5544991683058?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Climaster%20Ar%20Condicionado%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Orçamento</span></a>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HVACBusiness", "name": "Climaster Ar Condicionado", "telephone": "+5544991683058", "address": {"@type": "PostalAddress", "streetAddress": "R. Peruíbe, 563", "addressLocality": "Maringá", "addressRegion": "PR", "addressCountry": "BR"}, "areaServed": "Maringá", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}]}</script>
+<script>
+
+(function () {
+  var H = {"0": [], "1": [[480, 1080]], "2": [[480, 1080]], "3": [[480, 1080]], "4": [[480, 1080]], "5": [[480, 1080]], "6": []};
+  var NOMES = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+  function fmt(m) { if (m >= 1440) return "meia-noite"; var h = Math.floor(m / 60), r = m % 60; return h + "h" + (r ? (r < 10 ? "0" : "") + r : ""); }
+  function agora() {
+    try {
+      var p = new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date());
+      var v = {}; p.forEach(function (x) { v[x.type] = x.value; });
+      var d = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(v.weekday);
+      if (d < 0) throw 0;
+      return { d: d, m: (parseInt(v.hour, 10) % 24) * 60 + parseInt(v.minute, 10) };
+    } catch (err) { var n = new Date(); return { d: n.getDay(), m: n.getHours() * 60 + n.getMinutes() }; }
+  }
+  function sempre() { for (var d = 0; d < 7; d++) { var h = H[d]; if (!h || h.length !== 1 || h[0][0] !== 0 || h[0][1] < 1440) return false; } return true; }
+  function estado(t) {
+    if (sempre()) return { a: true, txt: "Aberto agora · atende 24 horas" };
+    var hs = H[t.d] || [], i;
+    for (i = 0; i < hs.length; i++) if (t.m >= hs[i][0] && t.m < hs[i][1]) return { a: true, txt: "Aberto agora, até " + fmt(hs[i][1]) };
+    for (i = 0; i < hs.length; i++) if (t.m < hs[i][0]) return { a: false, txt: "Fechado agora. Abre hoje às " + fmt(hs[i][0]) };
+    for (var k = 1; k <= 7; k++) { var d = (t.d + k) % 7; if (H[d] && H[d].length) return { a: false, txt: "Fechado agora. Abre " + (k === 1 ? "amanhã" : NOMES[d]) + " às " + fmt(H[d][0][0]) }; }
+    return { a: false, txt: "Fechado agora" };
+  }
+  var SVG = "http://www.w3.org/2000/svg";
+  function pt(c, r, m) { var a = m / 1440 * 2 * Math.PI; return [c + r * Math.sin(a), c - r * Math.cos(a)]; }
+  function mostrador(t) {
+    var dial = document.getElementById("dial"); if (!dial) return;
+    var C = 240, R = 168, g = dial.querySelector(".d-aberto"), hs = H[t.d] || [];
+    while (g.firstChild) g.removeChild(g.firstChild);
+    hs.forEach(function (iv) {
+      var el;
+      if (iv[1] - iv[0] >= 1440) { el = document.createElementNS(SVG, "circle"); el.setAttribute("cx", C); el.setAttribute("cy", C); el.setAttribute("r", R); }
+      else { var p = pt(C, R, iv[0]), q = pt(C, R, iv[1]); el = document.createElementNS(SVG, "path");
+        el.setAttribute("d", "M" + p[0].toFixed(1) + " " + p[1].toFixed(1) + "A" + R + " " + R + " 0 " + (iv[1] - iv[0] > 720 ? 1 : 0) + " 1 " + q[0].toFixed(1) + " " + q[1].toFixed(1)); }
+      g.appendChild(el);
+    });
+    var ag = dial.querySelector(".d-agora"), a = pt(C, R, t.m);
+    ag.setAttribute("transform", "translate(" + a[0].toFixed(1) + " " + a[1].toFixed(1) + ")"); ag.removeAttribute("hidden");
+  }
+  function atualizar() {
+    var t = agora(), s = estado(t);
+    document.querySelectorAll("[data-status]").forEach(function (el) {
+      el.classList.toggle("aberto", s.a); el.classList.toggle("fechado", !s.a); el.querySelector("span").textContent = s.txt; });
+    document.querySelectorAll("[data-dia]").forEach(function (el) { el.classList.toggle("hoje", +el.getAttribute("data-dia") === t.d); });
+    document.querySelectorAll(".trilha .agora").forEach(function (el) { el.style.left = (t.m / 14.4).toFixed(2) + "%"; });
+    mostrador(t);
+  }
+  atualizar(); setInterval(atualizar, 60000);
+  var f = document.querySelector(".flutua"), cta = document.getElementById("cta");
+  if (f && cta && "IntersectionObserver" in window) {
+    f.classList.add("oculto");
+    new IntersectionObserver(function (es) { f.classList.toggle("oculto", es[0].isIntersecting); }).observe(cta);
+  }
+})();
+
+</script>
+</body>
+</html>

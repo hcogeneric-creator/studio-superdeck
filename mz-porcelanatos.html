@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18191B">
+<title>MZ Porcelanatos | Jardim Olímpico, Maringá (demonstração)</title>
+<meta name="description" content="Porcelanato e pedra sob medida para bancadas, pias, escadas e churrasqueiras, em Maringá.">
+<meta property="og:title" content="MZ Porcelanatos">
+<meta property="og:description" content="Porcelanato e pedra sob medida para bancadas, pias, escadas e churrasqueiras, em Maringá.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500..800&amp;family=Jost:wght@400..700&amp;display=swap">
+<style>
+:root { --bg:#18191B; --bg2:#232425; --papel:#272829; --ink:#F1EEE8; --ink2:#B0AEAA; --linha:#434444; --acc:#D9C29A; --on:#18191B; --acc2:#C9C3B8; --acc-t:#D9C29A; --acc2-t:#C9C3B8; --acc2-i:#8D8881; --ink2-i:#484848; --cano1:#A7A6A2; --cano2:#7A7977; --cano3:#505050; --sombra:rgba(0,0,0,0.45); --estrela:#F5B301; --foco:#F1EEE8; --pedra:#111213; --risco:rgba(241,238,232,0.85); --marca:rgba(24,25,27,0.38); --f-d:"Syne", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --f-t:"Jost", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; --w-d:800; --w-d2:600; --w-h:800; --st:100%; --caixa:none; --esp:-0.035em; --esp2:0; --esp-h:-.02em; --fs1:min(calc((100vw - 40px) / 2.79), 150px);--fs2:min(calc((100vw - 40px) / 7.01), calc(var(--fs1) * 0.3)); }
+
+*, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--ink); font:400 17px/1.6 var(--f-t); -webkit-font-smoothing:antialiased; overflow-x:hidden; padding-bottom:92px; }
+a { color:inherit; }
+svg { display:block; }
+h1, h2, h3 { font-weight:inherit; }
+ul, ol { list-style:none; }
+:focus-visible { outline:3px solid var(--foco); outline-offset:3px; }
+.nw { white-space:nowrap; }
+.sr { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+.pular { position:absolute; left:12px; top:-80px; z-index:60; background:var(--ink); color:var(--bg); padding:12px 18px; font-weight:700; text-decoration:none; }
+.pular:focus { top:12px; }
+.tela { display:flex; flex-direction:column; }
+.aviso { background:var(--ink); color:var(--bg); font:500 13px/1.4 var(--f-t); text-align:center; padding:7px 16px; position:relative; z-index:5; }
+.cx { width:min(1240px, 100% - 40px); margin-inline:auto; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:58px; padding:14px 28px; background:var(--acc); color:var(--on);
+  font:700 17px/1.2 var(--f-t); text-decoration:none; text-align:left; border-radius:var(--raio); transition:transform .18s ease, box-shadow .18s ease; }
+.btn svg { width:23px; height:23px; flex:none; }
+.btn:hover { transform:translateY(-2px); box-shadow:0 12px 26px -12px var(--sombra); }
+.btn2 { display:inline-flex; align-items:center; gap:9px; min-height:46px; padding:10px 18px; border-radius:var(--raio); color:inherit; text-decoration:none;
+  font:700 15px/1.2 var(--f-t); box-shadow:inset 0 0 0 2px currentColor; transition:background-color .18s ease, color .18s ease; }
+.btn2 svg { width:19px; height:19px; flex:none; }
+.btn2:hover { background:var(--ink); color:var(--bg); box-shadow:inset 0 0 0 2px var(--ink); }
+.topo { display:flex; justify-content:space-between; align-items:center; gap:10px 18px; flex-wrap:wrap; padding:18px 0; position:relative; z-index:3; }
+.topo a { display:inline-flex; align-items:center; gap:8px; text-decoration:none; font:600 15px/1.25 var(--f-t); min-height:44px; }
+.topo a:hover span { text-decoration:underline; text-underline-offset:4px; }
+.topo svg { width:20px; height:20px; flex:none; }
+.nota { display:inline-flex; align-items:center; gap:10px; font:500 15.5px/1.3 var(--f-t); }
+.nota b { font-weight:800; }
+.estrelas { position:relative; display:inline-block; font-size:18px; line-height:1; letter-spacing:2px; color:var(--linha); white-space:nowrap; }
+.estrelas::before { content:"★★★★★"; }
+.estrelas::after { content:"★★★★★"; position:absolute; left:0; top:0; width:var(--v); overflow:hidden; color:var(--estrela); }
+.status { display:inline-flex; align-items:center; gap:10px; font:600 15.5px/1.3 var(--f-t); }
+.status i { width:10px; height:10px; border-radius:50%; background:currentColor; opacity:.45; flex:none; }
+.status.aberto i { background:#22B35E; opacity:1; box-shadow:0 0 0 4px rgba(34,179,94,.25); }
+.status.fechado i { background:#E5484D; opacity:1; box-shadow:0 0 0 4px rgba(229,72,77,.24); }
+.fatos { display:flex; flex-wrap:wrap; align-items:center; gap:12px 28px; }
+.wm { display:block; }
+.wm .l1, .wm .l2 { display:block; font-family:var(--f-d); font-stretch:var(--st); text-transform:var(--caixa); }
+.wm .l1 { font-size:var(--fs1); font-weight:var(--w-d); letter-spacing:var(--esp); }
+.wm .l2 { font-size:var(--fs2); font-weight:var(--w-d2); }
+main > section { padding:clamp(64px, 9vw, 120px) 0; position:relative; }
+table.horas { width:100%; border-collapse:collapse; margin-top:16px; font-variant-numeric:tabular-nums; }
+table.horas th, table.horas td { padding:11px 2px; border-bottom:1px solid var(--linha); text-align:left; font-weight:400; color:var(--ink2); }
+table.horas td { text-align:right; }
+table.horas tr.hoje th, table.horas tr.hoje td { color:var(--ink); font-weight:800; }
+table.horas tr.hoje th::after { content:" (hoje)"; font-weight:500; }
+.onde .status { margin-top:4px; }
+.end { font:var(--w-h) clamp(26px, 3vw, 38px)/1.15 var(--f-d); font-stretch:var(--st); margin:14px 0 22px; }
+.end small { display:block; font:400 18px/1.4 var(--f-t); font-stretch:100%; color:var(--ink2); margin-top:8px; }
+.rodape { padding:34px 0 40px; border-top:1px solid var(--linha); color:var(--ink2); font-size:14px; line-height:1.7; }
+.rodape p + p { margin-top:6px; }
+.rodape b { color:var(--ink); }
+.flutua { position:fixed; right:14px; bottom:calc(14px + env(safe-area-inset-bottom, 0px)); z-index:40; display:inline-flex; align-items:center; gap:9px;
+  min-height:58px; padding:0 22px 0 18px; border-radius:999px; background:var(--acc); color:var(--on); font:700 16px/1 var(--f-t); text-decoration:none;
+  box-shadow:0 14px 30px -10px rgba(0,0,0,.5), 0 0 0 2px var(--bg); transition:transform .25s ease, opacity .25s ease, visibility 0s linear 0s; }
+.flutua svg { width:24px; height:24px; }
+.flutua.oculto { transform:translateY(150%); opacity:0; visibility:hidden; transition:transform .25s ease, opacity .25s ease, visibility 0s linear .25s; }
+@media (min-width:900px) {
+  body { padding-bottom:0; }
+  .flutua { display:none; }
+  .tela { min-height:100vh; min-height:100svh; }
+  .hero { flex:1; }
+}
+@media (max-width:420px) {
+  .btn { width:100%; padding:14px 18px; font-size:16.5px; }
+  .topo a { font-size:14px; }
+  .topo .cid { display:none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+
+.l-marmo { --raio:0px; }
+.l-marmo .hero { display:grid; grid-template-columns:minmax(0, 1fr); }
+.l-marmo .painel { display:flex; flex-direction:column; }
+.l-marmo .painel .topo { width:auto; margin:0; padding:18px 20px; }
+.l-marmo .txt { display:flex; flex-direction:column; align-items:flex-start; padding:10px 20px 40px; }
+.l-marmo .wm .l1 { line-height:.86; }
+.l-marmo .wm .l2 { line-height:1; margin-top:.32em; letter-spacing:var(--esp2); }
+.l-marmo .regua { display:block; width:84px; height:2px; background:var(--ink); margin:26px 0 22px; }
+.l-marmo .chamada { font-size:clamp(17px, 1.45vw, 21px); line-height:1.5; color:var(--ink2); max-width:29em; margin-bottom:28px; }
+.l-marmo .acoes { margin-bottom:22px; }
+.l-marmo .btn { letter-spacing:.01em; }
+.l-marmo .chapa { position:relative; overflow:hidden; min-height:300px; background:var(--pedra); }
+.l-marmo .pedra { position:absolute; inset:0; width:100%; height:100%; }
+.l-marmo .desenho { position:absolute; left:6%; top:4%; width:88%; height:92%; }
+.l-marmo .risco * { fill:none; stroke:var(--risco); stroke-width:3; stroke-dasharray:14 9; }
+.l-marmo .risco .peca-marcada { fill:var(--marca); }
+.l-marmo .furo { fill:none; stroke:var(--risco); stroke-width:2.6; }
+.l-marmo .cota path { fill:none; stroke:var(--risco); stroke-width:1.6; }
+.l-marmo .etiqueta rect { fill:var(--papel); }
+.l-marmo .etiqueta text { fill:var(--ink); font:700 17px var(--f-t); text-anchor:middle; }
+.l-marmo h2 { font:var(--w-h) clamp(32px, 4.4vw, 60px)/1.04 var(--f-d); text-transform:var(--caixa); letter-spacing:var(--esp-h); text-wrap:balance; }
+.l-marmo .cab { display:grid; gap:16px; margin-bottom:44px; }
+.l-marmo .cab p { color:var(--ink2); font-size:18px; max-width:34em; }
+.l-marmo .corte { position:relative; isolation:isolate; display:grid; gap:12px; grid-template-columns:minmax(0, 1fr); }
+.l-marmo .corte > .pedra { z-index:-1; }
+.l-marmo .peca { min-height:250px; display:flex; align-items:flex-end; box-shadow:0 0 0 6px var(--bg); }
+.l-marmo .etq { background:var(--papel); padding:20px 22px 22px; width:min(100%, 380px); display:grid; gap:8px; justify-items:start; }
+.l-marmo .etq h3 { font:var(--w-h) 25px/1.12 var(--f-d); text-transform:var(--caixa); letter-spacing:var(--esp-h); }
+.l-marmo .etq p { color:var(--ink2); font-size:16px; }
+.l-marmo .etq .btn2 { margin-top:6px; }
+.l-marmo .passos { background:var(--bg2); }
+.l-marmo .passos ol { display:grid; margin-top:40px; border-top:1px solid var(--ink); }
+.l-marmo .passos li { padding:28px 0 30px; border-bottom:1px solid var(--linha); display:grid; grid-template-columns:auto 1fr; gap:4px 22px; }
+.l-marmo .passos .n { grid-row:span 2; font:var(--w-h) 64px/.9 var(--f-d); color:var(--acc-t); min-width:.8em; }
+.l-marmo .passos h3 { font:700 22px/1.25 var(--f-t); }
+.l-marmo .passos p { color:var(--ink2); max-width:24em; }
+.l-marmo .placa { display:grid; gap:48px; padding:clamp(28px, 5vw, 64px); border:1px solid var(--ink); outline:1px solid var(--linha); outline-offset:-10px; }
+.l-marmo .onde h2 { font-size:clamp(28px, 3vw, 40px); }
+.l-marmo .final { position:relative; overflow:hidden; isolation:isolate; padding:clamp(80px, 11vw, 150px) 0; background:var(--pedra); }
+.l-marmo .final > .pedra { z-index:-1; }
+.l-marmo .final .etq { width:min(100%, 640px); margin-inline:auto; padding:clamp(28px, 4vw, 48px); gap:14px; box-shadow:0 30px 60px -30px var(--sombra); }
+.l-marmo .final h2 { font-size:clamp(28px, 3.4vw, 44px); }
+.l-marmo .final p { font-size:18px; }
+.l-marmo .final .btn { margin-top:10px; }
+@media (min-width:640px) {
+  .l-marmo .corte { grid-template-columns:1fr 1fr; }
+  .l-marmo .corte .peca:first-of-type { grid-column:span 2; }
+  .l-marmo .corte.q6 .peca:first-of-type { grid-column:span 2; }
+  .l-marmo .corte.q6 .peca:last-of-type { grid-column:span 2; }
+}
+@media (min-width:900px) {
+  .l-marmo .hero { grid-template-columns:minmax(0, 1.12fr) minmax(0, .88fr); }
+  .l-marmo .painel { padding-left:max(20px, calc((100vw - 1240px) / 2)); padding-right:clamp(28px, 4vw, 64px); }
+  .l-marmo .painel .topo { padding:18px 0; }
+  .l-marmo .txt { flex:1; justify-content:center; padding:0 0 max(36px, 6vh); }
+  .l-marmo .chapa { min-height:0; }
+  .l-marmo .desenho { left:4%; top:8%; width:92%; height:84%; }
+  .l-marmo .cab { grid-template-columns:1.1fr 1fr; align-items:end; gap:48px; }
+  .l-marmo .passos ol { grid-template-columns:repeat(3, 1fr); border-bottom:1px solid var(--linha); }
+  .l-marmo .passos li { grid-template-columns:1fr; padding:34px 36px 36px; border-bottom:0; border-left:1px solid var(--linha); }
+  .l-marmo .passos li:first-child { border-left:0; padding-left:0; }
+  .l-marmo .passos .n { grid-row:auto; margin-bottom:14px; }
+  .l-marmo .placa { grid-template-columns:1fr 1fr; gap:80px; }
+}
+@media (min-width:1000px) {
+  .l-marmo .corte { grid-template-columns:repeat(12, minmax(0, 1fr)); grid-auto-rows:minmax(300px, auto); }
+  .l-marmo .corte .peca { grid-column:span 4; }
+  .l-marmo .corte.q5 .p1 { grid-column:1 / 8; }
+  .l-marmo .corte.q5 .p2 { grid-column:8 / 13; }
+  .l-marmo .corte.q6 .p1 { grid-column:1 / 6; }
+  .l-marmo .corte.q6 .p2 { grid-column:6 / 9; }
+  .l-marmo .corte.q6 .p3 { grid-column:9 / 13; }
+  .l-marmo .corte.q6 .p4 { grid-column:1 / 4; }
+  .l-marmo .corte.q6 .p5 { grid-column:4 / 9; }
+  .l-marmo .corte.q6 .p6 { grid-column:9 / 13; }
+}
+
+@media (min-width:900px) { :root { --fs1:min(calc((56vw - max(20px, (100vw - 1240px) / 2) - clamp(28px, 4vw, 64px)) / 2.79), 23vh, 220px);--fs2:min(calc((56vw - max(20px, (100vw - 1240px) / 2) - clamp(28px, 4vw, 64px)) / 7.01), calc(var(--fs1) * 0.27)); } }
+
+</style>
+</head>
+<body class="l-marmo">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="tela">
+<div class="aviso">Demonstração criada pelo Studio SuperDeck. Ainda não é o site oficial de MZ Porcelanatos.</div>
+<header class="hero" id="topo">
+  <div class="painel">
+    <div class="cx topo"><a class="ondefica" href="https://www.google.com/maps/search/?api=1&amp;query=MZ%20Porcelanatos%2C%20R.%20Bem-te-vi%2C%20851%2C%20Jardim%20Ol%C3%ADmpico%2C%20Maring%C3%A1%20-%20PR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7Z"/><circle cx="12" cy="9.8" r="2.6"/></svg><span>Jardim Olímpico<span class="cid">, Maringá</span></span></a><a class="fone" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp (44) 99928-2320"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>(44) 99928-2320</span></a></div>
+    <div class="txt">
+      <h1 class="wm"><span class="l1">MZ</span> <span class="l2">Porcelanatos</span></h1>
+      <span class="regua" aria-hidden="true"></span>
+      <p class="chamada">Porcelanato e pedra sob medida para bancadas, pias, escadas e churrasqueiras, em Maringá.</p>
+      <div class="acoes"><a class="btn" id="cta" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento no WhatsApp</span></a></div>
+      <div class="fatos"><p class="nota"><span class="estrelas" style="--v:100%" aria-hidden="true"></span><span><span class="sr">Nota </span><b>5,0</b> no Google · 43 avaliações</span></p><p class="status" data-status><i aria-hidden="true"></i><span>Seg a sex, 8h às 11h e 13h às 19h · Sáb, 8h às 12h</span></p></div>
+    </div>
+  </div>
+  <div class="chapa"><svg class="pedra" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <filter id="marmore-a" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".0011 .0032" numOctaves="4" seed="7" result="t0"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".004" numOctaves="2" seed="10" result="w"/><feDisplacementMap in="t0" in2="w" scale="50" xChannelSelector="R" yChannelSelector="G" result="t"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="r"/>
+    <feComponentTransfer in="r" result="a1"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feGaussianBlur in="a1" stdDeviation=".7" result="a1b"/>
+    <feComposite in="SourceGraphic" in2="a1b" operator="in" result="veio1"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1 0 0 0" result="g"/>
+    <feComponentTransfer in="g" result="a2"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="a2" operator="in" result="v2"/>
+    <feComponentTransfer in="v2" result="veio2"><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+    <feTurbulence type="fractalNoise" baseFrequency=".003" numOctaves="4" seed="12" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1.4 0 0 -.62" result="na"/>
+    <feComposite in="SourceGraphic" in2="na" operator="in" result="nv"/>
+    <feComponentTransfer in="nv" result="nuvem"><feFuncA type="linear" slope=".3"/></feComponentTransfer>
+    <feMerge><feMergeNode in="nuvem"/><feMergeNode in="veio2"/><feMergeNode in="veio1"/></feMerge>
+  </filter>
+  <rect width="1000" height="1000" fill="#111213"/>
+  <g transform="rotate(-30 500 500)"><rect x="-400" y="-400" width="1800" height="1800" fill="#ADA89F" filter="url(#marmore-a)"/></g>
+</svg><svg class="desenho" viewBox="0 0 600 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+  <g class="risco">
+    <rect class="peca-marcada" x="70" y="190" width="440" height="210"/>
+    <rect x="130" y="250" width="170" height="112" rx="16"/>
+    <rect x="360" y="252" width="112" height="108" rx="4"/>
+  </g>
+  <circle class="furo" cx="215" cy="222" r="8"/>
+  <g class="cota">
+    <path d="M70 128v34M510 128v34M70 145H510"/>
+    <path d="M548 190h30M548 400h30M563 190V400"/>
+  </g>
+  <g class="etiqueta"><rect x="222" y="129" width="136" height="32" rx="16"/><text x="290" y="151">sob medida</text></g>
+</svg></div>
+</header>
+</div>
+<main id="conteudo">
+<section class="servicos" aria-labelledby="t-serv">
+  <div class="cx">
+    <div class="cab"><h2 id="t-serv">O que a MZ faz sob medida</h2>
+    <p>Cada peça é cortada para o seu ambiente. Toque em Pedir orçamento: o WhatsApp abre com a mensagem pronta.</p></div>
+    <ul class="corte q6"><svg class="pedra" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <filter id="marmore-b" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".0011 .0032" numOctaves="4" seed="23" result="t0"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".004" numOctaves="2" seed="26" result="w"/><feDisplacementMap in="t0" in2="w" scale="50" xChannelSelector="R" yChannelSelector="G" result="t"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="r"/>
+    <feComponentTransfer in="r" result="a1"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feGaussianBlur in="a1" stdDeviation=".7" result="a1b"/>
+    <feComposite in="SourceGraphic" in2="a1b" operator="in" result="veio1"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1 0 0 0" result="g"/>
+    <feComponentTransfer in="g" result="a2"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="a2" operator="in" result="v2"/>
+    <feComponentTransfer in="v2" result="veio2"><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+    <feTurbulence type="fractalNoise" baseFrequency=".003" numOctaves="4" seed="28" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1.4 0 0 -.62" result="na"/>
+    <feComposite in="SourceGraphic" in2="na" operator="in" result="nv"/>
+    <feComponentTransfer in="nv" result="nuvem"><feFuncA type="linear" slope=".3"/></feComponentTransfer>
+    <feMerge><feMergeNode in="nuvem"/><feMergeNode in="veio2"/><feMergeNode in="veio1"/></feMerge>
+  </filter>
+  <rect width="1000" height="1000" fill="#111213"/>
+  <g transform="rotate(-22 500 500)"><rect x="-400" y="-400" width="1800" height="1800" fill="#ADA89F" filter="url(#marmore-b)"/></g>
+</svg><li class="peca p1"><div class="etq"><h3>Peças em porcelanato</h3><p>Bancadas, lavatórios e revestimentos em porcelanato cortados sob medida.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Pe%C3%A7as%20em%20porcelanato." target="_blank" rel="noopener" aria-label="Pedir orçamento de peças em porcelanato no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li><li class="peca p2"><div class="etq"><h3>Bancadas de cozinha</h3><p>Bancadas e ilhas sob medida, com recorte para cuba e cooktop.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Bancadas%20de%20cozinha." target="_blank" rel="noopener" aria-label="Pedir orçamento de bancadas de cozinha no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li><li class="peca p3"><div class="etq"><h3>Pias e lavatórios</h3><p>Pia de cozinha e lavatório de banheiro com o recorte da cuba no lugar certo.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Pias%20e%20lavat%C3%B3rios." target="_blank" rel="noopener" aria-label="Pedir orçamento de pias e lavatórios no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li><li class="peca p4"><div class="etq"><h3>Soleiras e peitoris</h3><p>Soleiras de porta e peitoris de janela cortados na medida do vão.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Soleiras%20e%20peitoris." target="_blank" rel="noopener" aria-label="Pedir orçamento de soleiras e peitoris no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li><li class="peca p5"><div class="etq"><h3>Escadas</h3><p>Degraus e espelhos de escada, para dentro ou fora de casa.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Escadas." target="_blank" rel="noopener" aria-label="Pedir orçamento de escadas no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li><li class="peca p6"><div class="etq"><h3>Churrasqueiras</h3><p>Revestimento e bancada para churrasqueira e área gourmet.</p><a class="btn2" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20um%20or%C3%A7amento%20de%3A%20Churrasqueiras." target="_blank" rel="noopener" aria-label="Pedir orçamento de churrasqueiras no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento</span></a></div></li></ul>
+  </div>
+</section>
+<section class="passos" aria-labelledby="t-passos">
+  <div class="cx">
+    <h2 id="t-passos">Como funciona</h2>
+    <ol><li><span class="n" aria-hidden="true">1</span><h3><span class="sr">Passo 1: </span>Chame no WhatsApp</h3><p>Toque no botão e conte qual peça você quer. Se tiver medidas ou uma foto do local, mande junto.</p></li><li><span class="n" aria-hidden="true">2</span><h3><span class="sr">Passo 2: </span>Receba o orçamento</h3><p>A MZ responde com o orçamento, e você tira as dúvidas ali mesmo, na conversa.</p></li><li><span class="n" aria-hidden="true">3</span><h3><span class="sr">Passo 3: </span>Agende</h3><p>Com o orçamento aprovado, é só combinar a data do serviço.</p></li></ol>
+  </div>
+</section>
+<section class="onde" aria-labelledby="t-onde">
+  <div class="cx placa">
+    <div><h2 id="t-onde">Endereço</h2><p class="end">R. Bem-te-vi, 851<small>Jardim Olímpico, Maringá - PR</small></p><a class="btn2" href="https://www.google.com/maps/search/?api=1&amp;query=MZ%20Porcelanatos%2C%20R.%20Bem-te-vi%2C%20851%2C%20Jardim%20Ol%C3%ADmpico%2C%20Maring%C3%A1%20-%20PR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21.5s-7-6.3-7-11.7a7 7 0 0 1 14 0c0 5.4-7 11.7-7 11.7Z"/><circle cx="12" cy="9.8" r="2.6"/></svg><span>Abrir no Google Maps</span></a></div>
+    <div><h2>Horário</h2><p class="status" data-status><i aria-hidden="true"></i><span>Seg a sex, 8h às 11h e 13h às 19h · Sáb, 8h às 12h</span></p><table class="horas"><caption class="sr">Horário de atendimento</caption><tbody><tr data-dia="1"><th scope="row">Segunda</th><td>8h às 11h e 13h às 19h</td></tr><tr data-dia="2"><th scope="row">Terça</th><td>8h às 11h e 13h às 19h</td></tr><tr data-dia="3"><th scope="row">Quarta</th><td>8h às 11h e 13h às 19h</td></tr><tr data-dia="4"><th scope="row">Quinta</th><td>8h às 11h e 13h às 19h</td></tr><tr data-dia="5"><th scope="row">Sexta</th><td>8h às 11h e 13h às 19h</td></tr><tr data-dia="6"><th scope="row">Sábado</th><td>8h às 12h</td></tr><tr data-dia="0"><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="final" aria-labelledby="t-final">
+  <svg class="pedra" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <filter id="marmore-c" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".0011 .0032" numOctaves="4" seed="41" result="t0"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".004" numOctaves="2" seed="44" result="w"/><feDisplacementMap in="t0" in2="w" scale="50" xChannelSelector="R" yChannelSelector="G" result="t"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="r"/>
+    <feComponentTransfer in="r" result="a1"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feGaussianBlur in="a1" stdDeviation=".7" result="a1b"/>
+    <feComposite in="SourceGraphic" in2="a1b" operator="in" result="veio1"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1 0 0 0" result="g"/>
+    <feComponentTransfer in="g" result="a2"><feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.00 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/></feComponentTransfer>
+    <feComposite in="SourceGraphic" in2="a2" operator="in" result="v2"/>
+    <feComponentTransfer in="v2" result="veio2"><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+    <feTurbulence type="fractalNoise" baseFrequency=".003" numOctaves="4" seed="46" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1.4 0 0 -.62" result="na"/>
+    <feComposite in="SourceGraphic" in2="na" operator="in" result="nv"/>
+    <feComponentTransfer in="nv" result="nuvem"><feFuncA type="linear" slope=".3"/></feComponentTransfer>
+    <feMerge><feMergeNode in="nuvem"/><feMergeNode in="veio2"/><feMergeNode in="veio1"/></feMerge>
+  </filter>
+  <rect width="1000" height="1000" fill="#111213"/>
+  <g transform="rotate(-38 500 500)"><rect x="-400" y="-400" width="1800" height="1800" fill="#ADA89F" filter="url(#marmore-c)"/></g>
+</svg>
+  <div class="cx"><div class="etq">
+    <h2 id="t-final">Tem uma peça em mente? Fale com a MZ.</h2>
+    <p>Mande as medidas ou uma foto do local pelo WhatsApp e peça o orçamento.</p>
+    <a class="btn" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Pedir orçamento no WhatsApp</span></a>
+  </div></div>
+</section>
+</main>
+<footer class="rodape"><div class="cx"><p><b>MZ Porcelanatos</b> · R. Bem-te-vi, 851, Jardim Olímpico, Maringá - PR · WhatsApp (44) 99928-2320</p><p>Site de demonstração feito pelo Studio SuperDeck com as informações públicas do Google Maps (endereço, horário e avaliações). As ilustrações foram desenhadas para esta página.</p></div></footer>
+<a class="flutua" href="https://wa.me/5544999282320?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20MZ%20Porcelanatos%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></svg><span>Orçamento</span></a>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "MZ Porcelanatos", "telephone": "+5544999282320", "address": {"@type": "PostalAddress", "streetAddress": "R. Bem-te-vi, 851", "addressLocality": "Maringá", "addressRegion": "PR", "addressCountry": "BR"}, "areaServed": "Maringá", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "11:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "13:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "08:00", "closes": "12:00"}]}</script>
+<script>
+
+(function () {
+  var H = {"0": [], "1": [[480, 660], [780, 1140]], "2": [[480, 660], [780, 1140]], "3": [[480, 660], [780, 1140]], "4": [[480, 660], [780, 1140]], "5": [[480, 660], [780, 1140]], "6": [[480, 720]]};
+  var NOMES = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+  function fmt(m) { if (m >= 1440) return "meia-noite"; var h = Math.floor(m / 60), r = m % 60; return h + "h" + (r ? (r < 10 ? "0" : "") + r : ""); }
+  function agora() {
+    try {
+      var p = new Intl.DateTimeFormat("en-US", { timeZone: "America/Sao_Paulo", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date());
+      var v = {}; p.forEach(function (x) { v[x.type] = x.value; });
+      var d = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(v.weekday);
+      if (d < 0) throw 0;
+      return { d: d, m: (parseInt(v.hour, 10) % 24) * 60 + parseInt(v.minute, 10) };
+    } catch (err) { var n = new Date(); return { d: n.getDay(), m: n.getHours() * 60 + n.getMinutes() }; }
+  }
+  function sempre() { for (var d = 0; d < 7; d++) { var h = H[d]; if (!h || h.length !== 1 || h[0][0] !== 0 || h[0][1] < 1440) return false; } return true; }
+  function estado(t) {
+    if (sempre()) return { a: true, txt: "Aberto agora · atende 24 horas" };
+    var hs = H[t.d] || [], i;
+    for (i = 0; i < hs.length; i++) if (t.m >= hs[i][0] && t.m < hs[i][1]) return { a: true, txt: "Aberto agora, até " + fmt(hs[i][1]) };
+    for (i = 0; i < hs.length; i++) if (t.m < hs[i][0]) return { a: false, txt: "Fechado agora. Abre hoje às " + fmt(hs[i][0]) };
+    for (var k = 1; k <= 7; k++) { var d = (t.d + k) % 7; if (H[d] && H[d].length) return { a: false, txt: "Fechado agora. Abre " + (k === 1 ? "amanhã" : NOMES[d]) + " às " + fmt(H[d][0][0]) }; }
+    return { a: false, txt: "Fechado agora" };
+  }
+  var SVG = "http://www.w3.org/2000/svg";
+  function pt(c, r, m) { var a = m / 1440 * 2 * Math.PI; return [c + r * Math.sin(a), c - r * Math.cos(a)]; }
+  function mostrador(t) {
+    var dial = document.getElementById("dial"); if (!dial) return;
+    var C = 240, R = 168, g = dial.querySelector(".d-aberto"), hs = H[t.d] || [];
+    while (g.firstChild) g.removeChild(g.firstChild);
+    hs.forEach(function (iv) {
+      var el;
+      if (iv[1] - iv[0] >= 1440) { el = document.createElementNS(SVG, "circle"); el.setAttribute("cx", C); el.setAttribute("cy", C); el.setAttribute("r", R); }
+      else { var p = pt(C, R, iv[0]), q = pt(C, R, iv[1]); el = document.createElementNS(SVG, "path");
+        el.setAttribute("d", "M" + p[0].toFixed(1) + " " + p[1].toFixed(1) + "A" + R + " " + R + " 0 " + (iv[1] - iv[0] > 720 ? 1 : 0) + " 1 " + q[0].toFixed(1) + " " + q[1].toFixed(1)); }
+      g.appendChild(el);
+    });
+    var ag = dial.querySelector(".d-agora"), a = pt(C, R, t.m);
+    ag.setAttribute("transform", "translate(" + a[0].toFixed(1) + " " + a[1].toFixed(1) + ")"); ag.removeAttribute("hidden");
+  }
+  function atualizar() {
+    var t = agora(), s = estado(t);
+    document.querySelectorAll("[data-status]").forEach(function (el) {
+      el.classList.toggle("aberto", s.a); el.classList.toggle("fechado", !s.a); el.querySelector("span").textContent = s.txt; });
+    document.querySelectorAll("[data-dia]").forEach(function (el) { el.classList.toggle("hoje", +el.getAttribute("data-dia") === t.d); });
+    document.querySelectorAll(".trilha .agora").forEach(function (el) { el.style.left = (t.m / 14.4).toFixed(2) + "%"; });
+    mostrador(t);
+  }
+  atualizar(); setInterval(atualizar, 60000);
+  var f = document.querySelector(".flutua"), cta = document.getElementById("cta");
+  if (f && cta && "IntersectionObserver" in window) {
+    f.classList.add("oculto");
+    new IntersectionObserver(function (es) { f.classList.toggle("oculto", es[0].isIntersecting); }).observe(cta);
+  }
+})();
+
+</script>
+</body>
+</html>
