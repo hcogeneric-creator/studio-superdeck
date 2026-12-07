@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&amp;display=swap">
 <style>
-  :root { --bg:#05283b; --bg2:#083a55; --ink:#ecf8fa; --ink2:#a5cbd3; --acc:#ff8a5b; --acc2:#3fd1c7; --on:#05283b; --btn:#ff8a5b; --on-btn:#2a0f04; --line:#1d4a63; --det:#3fd1c7; --lk:#ff8a5b; --acc-t:#ff8a5b; --acc2-t:#3fd1c7; --estrela:#ff8a5b; --on-acc2:#141414; --sub:#05283b; --moldura:color-mix(in srgb, #ff8a5b 55%, transparent); --wm:#ff8a5b; --r-b:0px; --r-f:0px; --f-d:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-s:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-b:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-h:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-d:400; --w-s:400; --w-h:400; --f-tag:italic 700 1em "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  :root { --bg:#f2f8f7; --bg2:#e0efed; --ink:#0c2a3a; --ink2:#3f5b66; --acc:#05283b; --acc2:#0d7f7a; --on:#ffffff; --btn:#ff8a5b; --on-btn:#2a0f04; --line:#cfe2e2; --det:#ff8a5b; --lk:#05283b; --acc-t:#05283b; --acc2-t:#0d7f7a; --estrela:#05283b; --on-acc2:#ffffff; --sub:#ffffff; --moldura:#cfe2e2; --wm:#05283b; --r-b:999px; --r-f:24px; --cp:#05283b; --cp-ink:#0c2a3a; --cp-ink2:#3f5b66; --wm1:#05283b; --wm2:#0d7f7a; --wm-sombra:transparent; --s-bg:#ff8a5b; --s-ink:#2a0f04; --meia:#3fd1c7; --fx:#05283b; --fx-ink:#ecf8fa; --fx-num:#ff8a5b; --card:#ffffff; --card-ink:#0c2a3a; --card-ink2:#3f5b66; --sel-bg:#ffffff; --sel-ic:#05283b; --anel:#ff8a5b; --pnl:#f4f1ea; --pnl-ink:#141414; --pnl-ink2:#4a4a4a; --pnl-2:#05283b; --duo2:#05283b; --gig:#05283b; --deco:#ff8a5b; --deco2:#3fd1c7; --ban:#05283b; --ban-ink:#ecf8fa; --ban-btn:#ff8a5b; --ban-on:#2a0f04; --f-d:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-s:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-b:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --f-h:"Archivo Black", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-d:400; --w-s:400; --w-h:400; --f-tag:italic 700 1em "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
@@ -185,45 +185,142 @@
   html.calmo *, html.calmo *::before, html.calmo *::after { animation:none !important; transition:none !important; } html.calmo { scroll-behavior:auto; }
   html.calmo [data-r] { opacity:1 !important; transform:none !important; }
 
-  .a-capa .hero { min-height:max(640px, min(calc(100svh - var(--topo)), 940px)); display:flex; color:var(--ink); background:var(--bg); }
-  .a-capa .h-foto { position:absolute; inset:0; z-index:-2; }
-  .a-capa .h-foto img { animation:kb 18s cubic-bezier(.2,.6,.2,1) both; }
-  @keyframes kb { from { transform:scale(1.08); } to { transform:none; } }
-  .a-capa .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, color-mix(in srgb, var(--bg) 92%, transparent) 0%, color-mix(in srgb, var(--bg) 50%, transparent) 30%, color-mix(in srgb, var(--bg) 10%, transparent) 46%, color-mix(in srgb, var(--bg) 70%, transparent) 66%, color-mix(in srgb, var(--bg) 97%, transparent) 88%); }
-  .a-capa .h-in { display:flex; flex-direction:column; width:var(--W); margin-inline:auto; }
-  .a-capa .wm { --fs:min(30vw, calc((100vw - 40px) / var(--em))); line-height:.84; letter-spacing:-.02em; margin-top:2px; }
-  .a-capa .wm .s { font:600 .15em/1 var(--f-b); letter-spacing:.3em; margin:0 0 .5em .2em; color:var(--acc2-t); }
-  .a-capa .h-base { margin-top:auto; display:grid; gap:22px; padding:30px 0 34px; align-items:end; }
-  .a-capa .tag { font:var(--f-tag); font-size:clamp(24px, 3vw, 36px); line-height:1.08; max-width:20em; margin-bottom:10px; text-wrap:balance; }
-  .a-capa .chamada { color:var(--ink); margin-bottom:20px; max-width:36em; }
-  .a-capa .nota-g { margin-top:14px; }
-  .a-capa .nota-g { margin-top:18px; }
-  .a-capa .h-in { position:relative; }
-  .a-capa .selo { width:104px; height:104px; align-self:flex-end; margin-top:16px; flex:none; }
-  .a-capa .selo .giro { transform-origin:100px 100px; animation:giro 40s linear infinite; }
+  /* ---- v7 pet: peças comuns ---- */
+  .pd { position:absolute; width:var(--s, 40px); height:var(--s, 40px); fill:var(--pc, var(--deco)); color:var(--pc, var(--deco)); rotate:var(--rt, 0deg); pointer-events:none; z-index:0; }
+  .pi { width:1em; height:1em; fill:currentColor; flex:none; }
+  .kick { display:inline-flex; align-items:center; gap:8px; font:800 14.5px/1.3 var(--f-b); letter-spacing:.02em; }
+  .selos { list-style:none; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px 14px; margin-top:22px; }
+  .selos li { display:flex; align-items:center; gap:10px; min-width:0; }
+  .selos .ic { flex:none; width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:var(--sel-bg); color:var(--sel-ic); box-shadow:0 6px 16px -10px rgba(0,0,0,.4); }
+  .selos .ic svg { width:20px; height:20px; }
+  .selos b { display:block; font:800 14px/1.2 var(--f-b); }
+  .selos small { display:block; font:500 12.5px/1.25 var(--f-b); opacity:.85; }
+  .btn.pill { min-height:62px; padding:0 30px 0 10px; gap:14px; border-radius:999px; font-size:16.5px; letter-spacing:.01em; }
+  .btn.pill .pw { width:44px; height:44px; border-radius:50%; display:grid; place-items:center; background:var(--on-btn); }
+  .btn.pill .pw svg { width:24px; height:24px; fill:var(--btn); }
+  .duo { font-family:var(--f-d); font-weight:var(--w-d); text-transform:uppercase; line-height:.95; }
+  .duo .c1 { color:var(--duo2); }
+  .sticker { position:absolute; z-index:4; display:grid; justify-items:center; align-content:center; text-align:center; width:132px; height:132px; border-radius:50%; background:#fff; color:#141414;
+    box-shadow:0 14px 30px -12px rgba(0,0,0,.45); rotate:-8deg; animation:balanco 5s ease-in-out infinite; }
+  .sticker b { font:var(--w-d) 40px/1 var(--f-d); color:var(--wm1); } .sticker span { color:#f5a400; font-size:12px; letter-spacing:.1em; } .sticker small { font:700 11.5px/1.2 var(--f-b); max-width:9em; }
+  @keyframes balanco { 50% { rotate:-2deg; translate:0 -4px; } }
+  @keyframes flutua { 50% { translate:0 -8px; } }
+  .pd.d1, .pd.d3 { animation:flutua 6s ease-in-out infinite; } .pd.d2 { animation:flutua 7s ease-in-out infinite reverse; }
+  /* cartões com foto */
+  .s-cards .cab { display:grid; gap:16px; }
+  .s-cards h2 { display:flex; align-items:center; gap:.3em; font-family:var(--f-d); font-weight:var(--w-d); }
+  .s-cards h2 .pi { width:.7em; height:.7em; fill:var(--deco); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { font:700 14.5px/1 var(--f-b); text-decoration:none; padding:11px 16px; border-radius:999px; border:1.5px solid currentColor; }
+  .chip:first-child { background:var(--btn); color:var(--on-btn); border-color:var(--btn); }
+  .cards { list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap:18px; margin:30px 0 4px; }
+  .cards li { position:relative; background:var(--card); color:var(--card-ink); border-radius:28px; padding:12px 12px 20px; display:flex; flex-direction:column; gap:6px; box-shadow:0 18px 40px -26px rgba(0,0,0,.45); scroll-margin-top:20px; }
+  .cards figure { aspect-ratio:4/3; border-radius:20px; margin-bottom:10px; }
+  .cards h3 { padding:0 8px; font:var(--w-d) clamp(22px, 2.3vw, 26px)/1.1 var(--f-d); }
+  .cards p { padding:0 8px; color:var(--card-ink2); font-size:15.5px; line-height:1.45; }
+  .cards .val { margin:auto 8px 0; align-self:flex-start; border:0; padding:12px 18px; border-radius:999px; background:var(--btn); color:var(--on-btn); font-size:14.5px; margin-top:14px; }
+  .s-cards .legenda { margin-top:18px; }
+  /* banner */
+  .banner { padding-top:30px !important; }
+  .bn { position:relative; overflow:hidden; isolation:isolate; border-radius:38px; background:var(--ban); color:var(--ban-ink); display:grid; gap:22px; justify-items:center; text-align:center; padding:34px 24px 36px; }
+  .bn .pd { --pc:color-mix(in srgb, var(--ban-ink) 22%, transparent); z-index:-1; }
+  .bn-foto { width:min(56vw, 220px); aspect-ratio:1; border-radius:50%; box-shadow:0 0 0 8px color-mix(in srgb, var(--ban-ink) 25%, transparent); }
+  .bn h2 { font-family:var(--f-d); font-weight:var(--w-d); margin:10px 0 10px; font-size:clamp(32px, 4.6vw, 52px); }
+  .bn-txt p:not(.kick) { opacity:.92; max-width:30em; }
+  .bn .btn { background:var(--ban-btn); color:var(--ban-on); }
+  .bn .kick { color:inherit !important; background:color-mix(in srgb, var(--ban-ink) 14%, transparent) !important; padding:7px 13px; border-radius:999px; }
+  .bn-fim { display:grid; justify-items:center; gap:18px; }
+  .selo-p { width:150px; height:150px; color:var(--deco); }
+  .selo-p .giro { transform-origin:100px 100px; animation:giro 40s linear infinite; }
   @keyframes giro { to { rotate:360deg; } }
-  .a-capa .s-indice .idx h3 { font-family:var(--f-d); font-weight:var(--w-d); }
-  .a-capa .nota { background:var(--bg); border-block:1px solid var(--line); }
+  /* nota em faixa */
+  .nota .btn.alt { color:inherit; }
   @media (min-width:860px) {
-    .a-capa .hero { min-height:min(calc(100svh - var(--topo)), 940px); }
-    .a-capa .wm { --fs:min(24svh, 230px, calc(var(--W) / var(--em-j))); white-space:nowrap; }
-    .a-capa .wm .l { display:inline; }
-    .a-capa .h-base { padding-bottom:5svh; } .a-capa .linhas { max-width:calc(100% - 240px); }
-    .a-capa .selo { position:absolute; right:0; bottom:5svh; margin:0; width:min(27svh, 190px); height:min(27svh, 190px); }
+    .selos { grid-template-columns:repeat(4, auto); justify-content:start; gap:14px 22px; }
+    .bn { grid-template-columns:auto minmax(0, 1fr) auto; text-align:left; justify-items:start; padding:30px 56px 30px 30px; gap:36px; align-items:center; }
+    .bn-foto { width:210px; }
+    .cards.n3 { grid-template-columns:repeat(3, 1fr); } .cards.n4 { grid-template-columns:repeat(4, 1fr); }
+  }
+
+  .a-alegre .h-grid, .a-campo .h-grid { display:grid; gap:34px; padding:4px 0 34px; position:relative; z-index:1; }
+  .wm2 { --fs:min(var(--capm), calc((100vw - 40px) / var(--em))); display:flex; flex-direction:column; align-items:flex-start; max-width:100%; font-family:var(--f-d); font-weight:var(--w-d); font-size:var(--fs); line-height:.9; margin:16px 0 4px; letter-spacing:.005em; }
+  .wm2 .l { display:block; white-space:nowrap; color:var(--wm1); text-shadow:.045em .05em 0 var(--wm-sombra); }
+  .wm2 .l:nth-child(2) { color:var(--wm2); }
+  .wm2 .s { display:inline-block; font:900 max(17px, .22em)/1 var(--f-b); background:var(--s-bg); color:var(--s-ink); padding:.22em .6em .28em; border-radius:999px; rotate:-3deg; margin:.2em 0 0 .08em; letter-spacing:.01em; }
+  .h-txt { min-width:0; }
+  .hero > .cx > .selos { position:relative; z-index:2; margin:0 0 6px; }
+  .h-arte { position:relative; justify-self:center; width:min(80vw, 400px); aspect-ratio:1; }
+  @media (max-width:859px) {
+    .h-txt { display:contents; }
+    .a-alegre .h-grid, .a-campo .h-grid { gap:0; grid-template-columns:minmax(0, 1fr); }
+    .h-grid .kick { order:1; justify-self:start; } .h-grid .wm2 { order:2; } .h-arte { order:3; width:min(76vw, 310px); margin:26px auto 30px; } .h-grid .chamada { order:4; margin-top:0 !important; } .h-grid .acoes { order:5; }
+  }
+  .h-arte .circ { position:absolute; inset:0; border-radius:50%; border:7px solid #fff; z-index:2; box-shadow:0 26px 50px -24px rgba(0,0,0,.5); }
+  .h-arte .circ img { animation:surge 1.2s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes surge { from { transform:scale(1.12); } to { transform:none; } }
+  .h-arte .meia { position:absolute; left:-9%; right:-9%; top:42%; bottom:-9%; border-radius:0 0 999px 999px; background:var(--meia); z-index:1; }
+  .h-arte .mini { position:absolute; z-index:3; width:30%; aspect-ratio:1; border-radius:50%; border:5px solid #fff; right:-6%; top:-2%; box-shadow:0 14px 30px -14px rgba(0,0,0,.5); }
+  .h-arte .sticker { left:-8%; bottom:-2%; width:118px; height:118px; } .h-arte .sticker b { font-size:36px; }
+  .h-arte .pd { z-index:3; }
+  @media (min-width:860px) {
+    .a-alegre .h-grid, .a-campo .h-grid { grid-template-columns:minmax(0, 1.2fr) minmax(0, 1fr); align-items:center; column-gap:48px; min-height:calc(min(100svh, 900px) - var(--topo) - 72px - var(--sc) - 16px); padding:0 0 8px; }
+    .wm2 { --fs:min(var(--cap), calc(var(--W) * .54 / var(--em))); }
+    .h-arte { width:min(100%, calc(100svh - var(--topo) - 72px - 100px), 430px); justify-self:end; margin-right:30px; }
+    .hero > .cx > .selos { grid-template-columns:repeat(4, minmax(0, 1fr)); justify-content:stretch; margin-top:10px; }
+  }
+
+  .a-campo .hero { background:var(--bg); --sc:0px; }
+  .a-campo .hero > .pd.f1, .a-campo .hero > .pd.f2 { --pc:color-mix(in srgb, var(--acc2) 14%, transparent); }
+  .a-campo .faixa { position:relative; z-index:3; background:var(--fx); color:var(--fx-ink); }
+  .a-campo .onda { display:block; position:absolute; left:0; top:100%; width:100%; height:30px; fill:var(--fx); margin-top:-1px; }
+  .a-campo .nav .mono { background:var(--deco); color:var(--ink); border:0; }
+  .a-campo .nav .mov { color:var(--fx-ink); }
+  .a-campo .h-grid { padding-top:44px; }
+  .a-campo .kick { color:var(--acc2-t); } .a-campo .kick .pi { color:var(--deco); }
+  .a-campo .wm2 .s { rotate:0deg; border-radius:12px; }
+  .a-campo .chamada { color:var(--ink2); margin:16px 0 22px; max-width:28em; }
+  .a-campo .selos .ic { background:#fff; box-shadow:0 0 0 1.5px var(--line), 0 8px 18px -12px rgba(0,0,0,.4); }
+  .a-campo .h-arte .circ { border-radius:58% 42% 50% 50% / 52% 48% 52% 48%; border:0; box-shadow:0 0 0 7px var(--acc2), 0 28px 50px -26px rgba(0,0,0,.5); }
+  .a-campo .h-arte .meia { left:auto; right:-10%; top:-8%; bottom:auto; width:62%; aspect-ratio:1; border-radius:50%; }
+  .a-campo .h-arte .mini { right:auto; left:-8%; top:auto; bottom:22%; }
+  .a-campo .h-arte .sticker { left:auto; right:-4%; bottom:-4%; }
+  .a-campo .pd.dl { fill:var(--deco2); color:var(--deco2); }
+  .a-campo .s-cards { padding-top:64px; }
+  .a-campo .s-cards .cab { justify-items:center; text-align:center; }
+  .a-campo .cards li { box-shadow:0 0 0 1.5px var(--line), 0 18px 40px -30px rgba(0,0,0,.4); }
+  .a-campo .cards { text-align:center; } .a-campo .cards .val { align-self:center; } .a-campo .cards li { align-items:stretch; }
+  .a-campo .hero { padding-bottom:0; }
+  .a-campo .base-onda { position:relative; z-index:2; background:var(--fx); color:var(--fx-ink); margin-top:36px; padding:4px 0 26px; }
+  .a-campo .onda2 { position:absolute; left:0; bottom:100%; width:100%; height:34px; fill:var(--fx); margin-bottom:-1px; display:block; }
+  .a-campo .base-onda .selos { margin:0; } .a-campo .base-onda .ic { background:color-mix(in srgb, #fff 12%, transparent); color:var(--deco); box-shadow:none; }
+  .a-campo .cards li:nth-child(4n+1) { --card:color-mix(in srgb, var(--deco) 22%, #fff); }
+  .a-campo .cards li:nth-child(4n+2) { --card:color-mix(in srgb, var(--acc2) 18%, #fff); }
+  .a-campo .cards li:nth-child(4n+3) { --card:color-mix(in srgb, var(--meia) 14%, #fff7ec); }
+  .a-campo .cards li:nth-child(4n+4) { --card:color-mix(in srgb, var(--acc) 10%, #fff); }
+  .a-campo .cards li { box-shadow:none !important; }
+  .a-campo .nota { background:var(--fx); color:var(--fx-ink); border-radius:38px; width:var(--W); margin:50px auto 0; }
+  .a-campo .nota .num { font-family:var(--f-d); color:var(--fx-num); }
+  .a-campo .nota .txt, .a-campo .nota small { color:var(--fx-ink); }
+  @media (min-width:860px) {
+    .a-campo .h-grid { min-height:calc(min(100svh, 900px) - var(--topo) - 72px); padding:30px 0 18px; }
+    .a-campo .s-cards .cab { grid-template-columns:1fr; }
+    .a-campo .h-grid { min-height:calc(min(100svh, 900px) - var(--topo) - 72px - 120px); padding:26px 0 0; }
+    .a-campo .base-onda { margin-top:28px; padding:2px 0 18px; }
+    .a-campo .base-onda .selos { grid-template-columns:repeat(4, minmax(0, 1fr)); }
+    .bn-fim { grid-auto-flow:column; align-items:center; gap:28px; }
   }
 
 </style>
 </head>
-<body class="a-capa">
+<body class="a-campo">
 <div class="aviso">Demonstração criada pelo Studio SuperDeck. Ainda não é o site oficial de Pet Shop Vieira Fauna Shopping.</div>
-<header class="hero" id="topo"><figure class="h-foto"><img src="https://images.unsplash.com/photo-1784766029024-fe0adb02c313?auto=format&fit=crop&w=1800&q=70" alt="" fetchpriority="high"></figure><div class="h-in"><nav class="nav" aria-label="Principal"><a class="marca" href="#topo" aria-label="Pet Shop Vieira Fauna Shopping, início"><span class="mono">VF</span></a><div class="lk"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#visita">Como chegar</a></div><button class="mov" type="button" aria-label="Alternar movimento"><i></i><span>Movimento</span></button></nav><h1 class="wm" style="--em:4.68; --em-j:9.36; --cap:min(15svh, 150px)" aria-label="VIEIRA FAUNA Pet Shop"><span class="s">Pet Shop</span><span class="l">VIEIRA</span> <span class="l">FAUNA</span></h1><svg class="selo" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anel-selo" d="M100,100 m-75,0 a75,75 0 1,1 150,0 a75,75 0 1,1 -150,0"/></defs><circle cx="100" cy="100" r="99" fill="#ff8a5b"/><circle cx="100" cy="100" r="56" fill="none" stroke="#1a1a1a" stroke-width="1"/><g class="giro"><text fill="#1a1a1a" style="font:700 14px &quot;Archivo&quot;, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif; letter-spacing:2px"><textPath href="#anel-selo" textLength="465" lengthAdjust="spacing">VIEIRA FAUNA • PET SHOP • </textPath></text></g><text x="100" y="101" text-anchor="middle" dominant-baseline="central" fill="#1a1a1a" style="font:400 58px &quot;Archivo Black&quot;, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif">VF</text></svg><div class="h-base"><div class="linhas"><p class="tag">Aquarismo, cães e gatos na Zona 01</p><p class="chamada">Aquarismo de verdade na Avenida Paraná: peixes, aquários e tudo para montar o seu. E a linha completa para cães e gatos.</p><div class="acoes"><a class="btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a><span class="status" id="status" role="status"><i></i><span>Veja os horários</span></span></div><p class="nota-g"><span class="e" aria-hidden="true">★</span><span><b>4,5</b> no Google, 299 avaliações</span></p></div></div></div></header>
+<header class="hero" id="topo"><svg class="pd f1" style="--s:120px; left:-30px; bottom:40px; --rt:-24deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg><svg class="pd f2" style="--s:70px; right:40%; top:120px; --rt:16deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg><div class="faixa"><div class="cx"><nav class="nav" aria-label="Principal"><a class="marca" href="#topo" aria-label="Pet Shop Vieira Fauna Shopping, início"><span class="mono">VF</span></a><div class="lk"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#visita">Como chegar</a></div><button class="mov" type="button" aria-label="Alternar movimento"><i></i><span>Movimento</span></button></nav></div><svg class="onda" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V18C1290 44 1110 46 930 28S560 2 380 16 120 44 0 24Z"/></svg></div><div class="cx"><div class="h-grid"><div class="h-txt"><p class="kick"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg>Aquarismo, cães e gatos na Zona 01</p><h1 class="wm2" data-fit data-fs style="--em:4.68; --cap:min(13.5svh, 112px); --capm:20vw" aria-label="Pet Shop Vieira Fauna Shopping"><span class="l">VIEIRA</span><span class="l">FAUNA</span><span class="s">Pet Shop</span></h1><p class="chamada">Aquarismo de verdade na Avenida Paraná: peixes, aquários e tudo para montar o seu. E a linha completa para cães e gatos.</p><div class="acoes"><a class="btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a><span class="status" id="status" role="status"><i></i><span>Veja os horários</span></span></div></div><div class="h-arte"><span class="meia" aria-hidden="true"></span><figure class="circ"><img src="https://images.unsplash.com/photo-1784766029024-fe0adb02c313?auto=format&fit=crop&w=1000&q=70" alt="" style="object-position:55% 50%" fetchpriority="high"></figure><figure class="mini"><img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=300&q=70" alt="" style="object-position:50% 40%" loading="lazy"></figure><p class="sticker"><b>4,5</b><span>★★★★★</span><small>299 avaliações no Google</small></p><svg class="pd d1 dl" style="--s:54px; right:-2%; top:4%; --rt:10deg" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="13" cy="13" r="4" fill="currentColor" opacity=".55"/></svg><svg class="pd d2 dl" style="--s:34px; left:2%; bottom:10%; --rt:-50deg" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="13" cy="13" r="4" fill="currentColor" opacity=".55"/></svg><svg class="pd d3" style="--s:34px; right:6%; bottom:-2%; --rt:24deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg><svg class="pd d4" style="--s:26px; left:-4%; top:12%; --rt:-18deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg></div></div></div><div class="base-onda"><svg class="onda2" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V20C180 2 400 0 620 18S1060 46 1240 30 1400 8 1440 12V46Z"/></svg><div class="cx"><ul class="selos"><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.900 6.100 6.600.800-4.900 4.600 1.300 6.600L12 17.300 6.100 20.600l1.300-6.600L2.500 9.400l6.600-.800z"/></svg></span><span><b>4,5 no Google</b><small>299 avaliações</small></span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.200 2"/></svg></span><span><b>Segunda a sábado</b><small>8h às 18h, seg. a sex.</small></span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.400"/></svg></span><span><b>Zona 01</b><small>Maringá, PR</small></span></li><li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><b>Atende por telefone</b><small>(44) 3222-7040</small></span></li></ul></div></div></header>
 <main>
-<section class="servicos s-indice" id="servicos"><div class="cx"><h2 data-r>O que você encontra aqui</h2><p class="intro" data-r>Aquarismo, cães e gatos na Zona 01</p><ul class="idx"><li data-r style="--i:0"><h3>Peixes e aquários</h3><p>Variedade de espécies e orientação para montar e manter o aquário.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li data-r style="--i:1"><h3>Produtos para aquarismo</h3><p>Equipamentos, alimentação e itens difíceis de achar.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li data-r style="--i:2"><h3>Cães e gatos</h3><p>Rações, acessórios e cuidados do dia a dia.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li data-r style="--i:3"><h3>Entrega</h3><p>Peça por telefone e receba em casa.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li></ul><p class="obs" data-r>Disponibilidade de espécies e valores: ligue para a loja.</p><a class="btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a></div></section>
-<section class="galeria g-tira"><div class="cx"><div class="gal"><figure data-r style="--i:0"><img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:1"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:2"><img src="https://images.unsplash.com/photo-1571752726703-5e7d1f6a986d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure><figure data-r style="--i:3"><img src="https://images.unsplash.com/photo-1764175760902-9cf284d444de?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"></figure></div><p class="legenda">Fotos ilustrativas. No site final entram as fotos reais de Pet Shop Vieira Fauna Shopping.</p></div></section>
+<section class="servicos s-cards" id="servicos"><div class="cx"><div class="cab"><h2 data-r><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg>O que você encontra aqui</h2><nav class="chips" aria-label="Atalhos"><a class="chip" href="#sv-0">Peixes e aquários</a><a class="chip" href="#sv-1">Produtos para aquarismo</a><a class="chip" href="#sv-2">Cães e gatos</a><a class="chip" href="#sv-3">Entrega</a></nav></div><ul class="cards n4"><li id="sv-0" data-r style="--i:0"><figure><img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Peixes e aquários</h3><p>Variedade de espécies e orientação para montar e manter o aquário.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li id="sv-1" data-r style="--i:1"><figure><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Produtos para aquarismo</h3><p>Equipamentos, alimentação e itens difíceis de achar.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li id="sv-2" data-r style="--i:2"><figure><img src="https://images.unsplash.com/photo-1588943211346-0908a1fb0b01?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Cães e gatos</h3><p>Rações, acessórios e cuidados do dia a dia.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li><li id="sv-3" data-r style="--i:3"><figure><img src="https://images.unsplash.com/photo-1764175760902-9cf284d444de?auto=format&fit=crop&w=700&q=70" alt="" style="object-position:50% 45%" loading="lazy"></figure><h3>Entrega</h3><p>Peça por telefone e receba em casa.</p><a class="val" href="tel:+554432227040">Consultar por telefone</a></li></ul><p class="legenda">Fotos ilustrativas. No site final entram as fotos reais de Pet Shop Vieira Fauna Shopping.</p><p class="obs" data-r>Disponibilidade de espécies e valores: ligue para a loja.</p></div></section>
+<section class="banner"><div class="cx"><div class="bn" data-r><svg class="pd b1" style="--s:90px; right:-14px; top:-18px; --rt:22deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg><svg class="pd b2" style="--s:44px; right:26%; bottom:-10px; --rt:-14deg" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg><figure class="bn-foto"><img src="https://images.unsplash.com/photo-1571752726703-5e7d1f6a986d?auto=format&fit=crop&w=600&q=70" alt="" style="object-position:50% 40%" loading="lazy"></figure><div class="bn-txt"><p class="kick"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg>Pet Shop Vieira Fauna Shopping</p><h2>Monte o aquário dos seus sonhos</h2><p>Disponibilidade de espécies e valores: ligue para a loja.</p></div><div class="bn-fim"><svg class="selo-p" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="anel-p" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="100" cy="100" r="54" fill="none" stroke="currentColor" stroke-width="1.5"/><g class="giro"><text fill="currentColor" style="font:800 13px var(--f-b); letter-spacing:1.5px"><textPath href="#anel-p" textLength="462" lengthAdjust="spacing">VIEIRA FAUNA • PET SHOP • MARINGÁ • </textPath></text></g><g fill="currentColor"><svg x="62" y="60" width="76" height="76" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6" cy="9" rx="2.2" ry="3"/><ellipse cx="11" cy="5.500" rx="2.200" ry="3"/><ellipse cx="16.500" cy="6.500" rx="2.200" ry="3"/><ellipse cx="20" cy="11.500" rx="2" ry="2.800"/><path d="M12.500 11c-3.500 0-6.500 3.500-6.500 6.500 0 2 1.500 3 3.200 3 1.300 0 2.200-.600 3.300-.600s2 .600 3.300.600c1.700 0 3.200-1 3.200-3 0-3-3-6.500-6.500-6.500Z"/></svg></g></svg><a class="btn bn-btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a></div></div></div></section>
 <section class="nota" id="avaliacoes"><div class="cx"><p class="num" data-r>4,5</p><p class="est" aria-hidden="true">★★★★★</p><p class="txt">É a nota de Pet Shop Vieira Fauna Shopping no Google, com 299 avaliações de clientes.</p><a class="btn alt" href="https://maps.google.com/maps?cid=6372575642105540893" target="_blank" rel="noopener">Ler as avaliações no Google</a><small>Nota consultada no Google Maps em dezembro de 2026.</small></div></section>
 <section class="visita" id="visita"><div class="cx"><div><h2 data-r>Venha conhecer</h2><table><tr data-dia="1"><td>Segunda</td><td>8h às 18h</td></tr><tr data-dia="2"><td>Terça</td><td>8h às 18h</td></tr><tr data-dia="3"><td>Quarta</td><td>8h às 18h</td></tr><tr data-dia="4"><td>Quinta</td><td>8h às 18h</td></tr><tr data-dia="5"><td>Sexta</td><td>8h às 18h</td></tr><tr data-dia="6"><td>Sábado</td><td>8h às 12h</td></tr><tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr></table><p class="end"><b>Av. Paraná, 652</b><br>Zona 01, Maringá, PR<br>Fazemos entrega.</p><div class="acoes"><a class="btn alt" href="https://maps.google.com/maps?cid=6372575642105540893" target="_blank" rel="noopener">Traçar rota</a></div></div><iframe class="mapa" title="Mapa com a localização de Pet Shop Vieira Fauna Shopping" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pet%20Shop%20Vieira%20Fauna%20Shopping%2C%20Av.%20Paran%C3%A1%2C%20652%2C%20Maring%C3%A1%20PR&amp;output=embed"></iframe></div></section>
 <section class="faq"><div class="cx"><h2 data-r>Dúvidas rápidas</h2><details><summary>Como eu agendo?</summary><p>Por telefone: toque em Ligar agora e fale direto com a equipe.</p></details><details><summary>Onde fica?</summary><p>Av. Paraná, 652, Zona 01, Maringá. O botão Traçar rota abre o caminho no Google Maps.</p></details><details><summary>Qual o horário de funcionamento?</summary><p>A tabela completa está em Venha conhecer, e o site mostra se está aberto agora.</p></details><details><summary>Quanto custa?</summary><p>Disponibilidade de espécies e valores: ligue para a loja.</p></details><details><summary>Vocês entregam?</summary><p>Sim, fazem entrega. Combine pelo telefone.</p></details></div></section>
-<section class="final"><div class="cx"><p class="fm" aria-hidden="true">VIEIRA FAUNA</p><h2 data-r>Monte o aquário dos seus sonhos.</h2><a class="btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a></div></section>
 </main>
 <footer><div class="cx">Pet Shop Vieira Fauna Shopping, Av. Paraná, 652, Zona 01, Maringá, PR<br>Site de demonstração feito pelo Studio SuperDeck. Fotos ilustrativas de banco de imagens (Unsplash).</div></footer>
 <div class="barra"><a class="btn" href="tel:+554432227040" target="_blank" rel="noopener">Ligar agora</a></div>
@@ -267,6 +364,19 @@
     tabs.forEach(function (t, i) { t.addEventListener("click", function () { abrir(t); });
       t.addEventListener("keydown", function (ev) { var k = ev.key === "ArrowRight" ? 1 : ev.key === "ArrowLeft" ? -1 : 0; if (k) { ev.preventDefault(); abrir(tabs[(i + k + tabs.length) % tabs.length], true); } }); });
     if (tabs.length) abrir(tabs[0]);
+  })();
+
+  (function () {
+    var d = document;
+    function fit() {
+      d.querySelectorAll("[data-fit]").forEach(function (h) {
+        var alvo = h.closest("[data-fs]") || h; alvo.style.removeProperty("--fs");
+        var r = h.clientWidth / h.scrollWidth;
+        if (r < 1) alvo.style.setProperty("--fs", (parseFloat(getComputedStyle(h).fontSize) * r * .97) + "px");
+      });
+    }
+    fit(); if (d.fonts && d.fonts.ready) d.fonts.ready.then(fit);
+    var t; window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 120); });
   })();
 
 </script>
